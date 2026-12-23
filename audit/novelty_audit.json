@@ -1,0 +1,164 @@
+{
+ "targets": [
+  {
+   "target": "C(56,13,3)",
+   "ours": 133,
+   "best_direct": {
+    "size": 136,
+    "cell": "C(56,13,3)",
+    "source": "ljcr",
+    "detail": ""
+   },
+   "best_implied": {
+    "size": 136,
+    "cell": "C(56,13,3)",
+    "source": "ljcr",
+    "detail": ""
+   },
+   "best_other_cell": {
+    "size": 142,
+    "cell": "C(57,13,3)",
+    "source": "ljcr",
+    "detail": ""
+   },
+   "files_at_or_below_ours": [],
+   "novel": true
+  },
+  {
+   "target": "C(57,13,3)",
+   "ours": 137,
+   "best_direct": {
+    "size": 142,
+    "cell": "C(57,13,3)",
+    "source": "ljcr",
+    "detail": ""
+   },
+   "best_implied": {
+    "size": 142,
+    "cell": "C(57,13,3)",
+    "source": "ljcr",
+    "detail": ""
+   },
+   "best_other_cell": {
+    "size": 143,
+    "cell": "C(58,13,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_58_13_3_143.txt"
+   },
+   "files_at_or_below_ours": [],
+   "novel": true
+  },
+  {
+   "target": "C(68,15,3)",
+   "ours": 145,
+   "best_direct": {
+    "size": 144,
+    "cell": "C(68,15,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_68_15_3_144.txt"
+   },
+   "best_implied": {
+    "size": 144,
+    "cell": "C(68,15,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_68_15_3_144.txt"
+   },
+   "best_other_cell": {
+    "size": 148,
+    "cell": "C(70,15,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_70_15_3_148.txt"
+   },
+   "files_at_or_below_ours": [
+    {
+     "file": "zenodo-extracts/korol/members/covering-designs-records__coverings__t3__C_68_15_3_144.txt",
+     "cell": "C(68,15,3)",
+     "lines": 144,
+     "valid": true
+    }
+   ],
+   "novel": false
+  },
+  {
+   "target": "C(69,15,3)",
+   "ours": 146,
+   "best_direct": {
+    "size": 149,
+    "cell": "C(69,15,3)",
+    "source": "user20261223",
+    "detail": ""
+   },
+   "best_implied": {
+    "size": 148,
+    "cell": "C(70,15,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_70_15_3_148.txt"
+   },
+   "best_other_cell": {
+    "size": 148,
+    "cell": "C(70,15,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_70_15_3_148.txt"
+   },
+   "files_at_or_below_ours": [],
+   "novel": true
+  },
+  {
+   "target": "C(70,15,3)",
+   "ours": 148,
+   "best_direct": {
+    "size": 148,
+    "cell": "C(70,15,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_70_15_3_148.txt"
+   },
+   "best_implied": {
+    "size": 148,
+    "cell": "C(70,15,3)",
+    "source": "korol",
+    "detail": "coverings/t3/C_70_15_3_148.txt"
+   },
+   "best_other_cell": {
+    "size": 168,
+    "cell": "C(71,15,3)",
+    "source": "ljcr",
+    "detail": ""
+   },
+   "files_at_or_below_ours": [
+    {
+     "file": "zenodo-extracts/korol/members/covering-designs-records__coverings__t3__C_70_15_3_148.txt",
+     "cell": "C(70,15,3)",
+     "lines": 148,
+     "valid": true
+    }
+   ],
+   "novel": false
+  },
+  {
+   "target": "C(75,17,3)",
+   "ours": 142,
+   "best_direct": {
+    "size": 143,
+    "cell": "C(75,17,3)",
+    "source": "user20261223",
+    "detail": ""
+   },
+   "best_implied": {
+    "size": 143,
+    "cell": "C(75,17,3)",
+    "source": "user20261223",
+    "detail": ""
+   },
+   "best_other_cell": {
+    "size": 145,
+    "cell": "C(76,17,3)",
+    "source": "live16nov",
+    "detail": ""
+   },
+   "files_at_or_below_ours": [],
+   "novel": true
+  }
+ ],
+ "cells_loaded": 1859,
+ "files_seen": 428
+}

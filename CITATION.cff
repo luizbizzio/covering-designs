@@ -1,0 +1,82 @@
+cff-version: 1.2.0
+message: "If you use these coverings, please cite them as below."
+title: "Four improved upper bounds for triple covering numbers: C(56,13,3) <= 133, C(57,13,3) <= 137, C(69,15,3) <= 146, C(75,17,3) <= 142"
+type: dataset
+version: 1.0.0
+date-released: "2026-12-23"
+repository-code: "https://github.com/luizbizzio/covering-designs"
+url: "https://github.com/luizbizzio/covering-designs"
+authors:
+  - family-names: "Bizzio"
+    given-names: "Luiz"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0007-3653-0926"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - covering design
+  - covering number
+  - upper bound
+  - projective geometry
+  - PG(3,5)
+  - local search
+abstract: >-
+  Explicit (v,k,3) covering designs with 133, 137, 146 and 142 blocks for (v,k) = (56,13), (57,13),
+  (69,15) and (75,17), improving the best publicly known upper bounds as of 2026-12-23. Built from
+  planes of PG(3,5) with point weights in {0,1,2}, then shortened by weighted local search. Includes
+  two independent exact verifiers, source code with a byte-exact reproduction script, provenance and a
+  novelty audit. The bounds are not claimed to be optimal. Software and computations were prepared
+  under the direction of the author, with AI assistance from Astra 6.3 (initial investigation and specification), Claude Opus 5.6 and Claude Opus 5.5 (Anthropic, through Claude Code; software, computations, audit and documents) and GPT-6.2 Sol (OpenAI, through ChatGPT; independent verification); see AI_DISCLOSURE.md.
+identifiers:
+  - type: url
+    value: "https://coveringrepository.com/history.aspx?id=111597"
+    description: "Covering Repository entry for C(56,13,3)"
+  - type: url
+    value: "https://coveringrepository.com/history.aspx?id=111598"
+    description: "Covering Repository entry for C(57,13,3)"
+  - type: url
+    value: "https://coveringrepository.com/history.aspx?id=111779"
+    description: "Covering Repository entry for C(69,15,3)"
+  - type: url
+    value: "https://coveringrepository.com/history.aspx?id=111950"
+    description: "Covering Repository entry for C(75,17,3)"
+references:
+  - type: dataset
+    title: "La Jolla Coverings Repository"
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+    version: 1.2.1
+    doi: 10.5281/zenodo.24119701
+  - type: dataset
+    title: "New upper bounds for covering designs C(v,k,t) with t <= 8, and exact values for small cases"
+    authors:
+      - family-names: Korol
+        given-names: Vadym
+    date-published: "2026-12-22"
+    doi: 10.5281/zenodo.25539694
+  - type: article
+    title: "New constructions for covering designs"
+    authors:
+      - family-names: Gordon
+        given-names: Daniel M.
+      - family-names: Kuperberg
+        given-names: Greg
+      - family-names: Patashnik
+        given-names: Oren
+    journal: "Journal of Combinatorial Designs"
+    volume: 3
+    year: 1995
+    start: 269
+    end: 284
+  - type: article
+    title: "On coverings"
+    authors:
+      - family-names: Schönheim
+        given-names: J.
+    journal: "Pacific Journal of Mathematics"
+    volume: 14
+    year: 1964
+    start: 1405
+    end: 1411

@@ -1,0 +1,16 @@
+{
+ "source": "https://coveringrepository.com/systems.aspx, filters k, t=3, m=3, read in Claude's built-in browser",
+ "date": "2026-12-23",
+ "time_utc_approx": "05:58",
+ "cells": {
+  "56,13,3": {"blocks": 136, "lower_bound": 117, "credit": "Franco Atzeni, Local Search, 25/08/2025"},
+  "57,13,3": {"blocks": 142, "lower_bound": 119, "credit": "Franco Atzeni, Local Search, 21/02/2025"},
+  "58,13,3": {"blocks": 146, "lower_bound": 130, "credit": "Franco Atzeni, Local Search, 21/02/2025"},
+  "68,15,3": {"blocks": 146, "lower_bound": 132, "credit": "Wynand van Staden, 19/10/2026"},
+  "69,15,3": {"blocks": 149, "lower_bound": 138, "credit": "FrancoAtzeni, 23/11/2026"},
+  "70,15,3": {"blocks": 151, "lower_bound": 140, "credit": "FrancoAtzeni, 23/11/2026"},
+  "75,17,3": {"blocks": 143, "lower_bound": 120, "credit": "FrancoAtzeni, 23/11/2026"},
+  "76,17,3": {"blocks": 144, "lower_bound": 126, "credit": "FrancoAtzeni, 23/11/2026"}
+ },
+ "conclusion": "C(56,13,3)<=133, C(57,13,3)<=137, C(69,15,3)<=146, C(75,17,3)<=142 are below the live values and below every implied value from these cells and from Korol (Zenodo 10.5281/zenodo.25539694)."
+}

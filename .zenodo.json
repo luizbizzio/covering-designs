@@ -1,0 +1,71 @@
+{
+  "title": "Four improved upper bounds for triple covering numbers: C(56,13,3) <= 133, C(57,13,3) <= 137, C(69,15,3) <= 146, C(75,17,3) <= 142",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Bizzio, Luiz",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0007-3653-0926"
+    }
+  ],
+  "description": "<p>A (v,k,t) covering design is a family of k-element blocks of a v-set such that every t-subset lies in some block; C(v,k,t) is the least number of blocks. This dataset gives explicit (v,k,3) coverings with 133, 137, 146 and 142 blocks for (v,k) = (56,13), (57,13), (69,15) and (75,17). They improve the best publicly known upper bounds as of 2026-12-23 (136, 142, 148 and 143) and are published on the Covering Repository (coveringrepository.com). These are upper bounds only; none is claimed to be optimal.</p><p>Construction: planes of PG(3,5) with point weights in {0,1,2} give a 156-block covering, and weighted local search then removes blocks. Both are established techniques; no new algorithm is claimed.</p><p>Included: the coverings as plain text, two independent exhaustive verifiers (Python standard library, exact integer arithmetic), full source of the seed generator and the search program, a script that reproduces the four coverings byte for byte, provenance, SHA-256 hashes and a novelty audit listing every source checked.</p><p>Luiz Bizzio directed this work and is responsible for it. AI tools took part: Astra 6.3 (initial investigation and specification), Claude Opus 5.6 and Claude Opus 5.5 (Anthropic, through Claude Code; software, computations, audit and documents) and GPT-6.2 Sol (OpenAI, through ChatGPT; independent verification). See AI_DISCLOSURE.md for each contribution.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "covering design",
+    "covering number",
+    "upper bound",
+    "combinatorial design",
+    "projective geometry",
+    "local search"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/luizbizzio/covering-designs",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coveringrepository.com/history.aspx?id=111597",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coveringrepository.com/history.aspx?id=111598",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coveringrepository.com/history.aspx?id=111779",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coveringrepository.com/history.aspx?id=111950",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24119701",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.25539694",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "arXiv:math/9502238",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Code under MIT, data under CC BY 4.0: see LICENSE.md.",
+  "publication_date": "2026-12-23"
+}

@@ -1,0 +1,203 @@
+{
+ "package": "covering-designs v1.0.0",
+ "coverings": [
+  {
+   "parameters": [
+    56,
+    13,
+    3
+   ],
+   "blocks": 133,
+   "previous_best": 136,
+   "previous_best_source": "coveringrepository.com 2026-12-23 (F. Atzeni, 2025, local search)",
+   "covering_file": "coverings/C_56_13_3_133.txt",
+   "covering_sha256": "684f17bc26257fb05abd261d75f0a66152dc14411f189febf9ed7f99d8aed5c9",
+   "repository_format_file": "submission/covering_repository/56,13,03,03=133.txt",
+   "repository_format_sha256": "34a7a75a0538d56cb8ac2c6bdf668a343ea06753ec42aa2fc48577230e7990b6",
+   "seed_file": "seeds/pg_56_13_5613_000.txt",
+   "seed_sha256": "4a8254223233daa8aa9acbadf6a23619fd1af6b45cabcfbc2a0af4a89685b033",
+   "seed_blocks": 156,
+   "seed_command": "python reproduce/tools/pg_seeds.py 56 13 3 OUTDIR --q 5 --steps 600000 --bonus 0,1,2.5 --seed 5613",
+   "seed_command_note": "COUNT=3 permits 30 annealing attempts; the original screen used COUNT>=2. The first successful attempt, written as seed 000, does not depend on COUNT once enough attempts are allowed.",
+   "search_command": "covsearch search --v 56 --k 13 --t 3 --child SEEDFILE --target 1 --seconds 5 --threads 1 --dir RUNDIR --report 9999",
+   "search_engine_seed": 1,
+   "search_defaults": "weighted local search (--algo wls), triple weights raised only at local minima (--local-min 1), halved when the largest reaches 8 (--wcap 8), tabu tenure 7: the defaults of this build",
+   "found_after_wall_seconds": 0.68,
+   "found_at_step": 56061,
+   "date_found": "2026-12-23",
+   "engine_build": "Dec 23 2026 05:18:34 msvc 194435230",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "archived_binary": "seed and covering byte-identical",
+    "rebuilt_from_reproduce/src": "seed and covering byte-identical",
+    "reproduce.ps1": "passed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods)",
+    "check_pairs.py": "COVERING",
+    "user_reported_external": "GPT-6.2 Sol (OpenAI, through ChatGPT), two exhaustive methods, without the project's software; reported by the author, not part of this package"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (archived build, 2026-12-23)",
+    "screen_that_found_this_covering": "Claude Opus 5.5",
+    "verifier_verify.py": "Claude Opus 5.6",
+    "verifier_check_pairs.py": "Claude Opus 5.5",
+    "reproduction_and_audit": "Claude Opus 5.5",
+    "direction": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111597",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+  },
+  {
+   "parameters": [
+    57,
+    13,
+    3
+   ],
+   "blocks": 137,
+   "previous_best": 142,
+   "previous_best_source": "coveringrepository.com 2026-12-23 (F. Atzeni, 2025, local search)",
+   "covering_file": "coverings/C_57_13_3_137.txt",
+   "covering_sha256": "0a074703190df8f9060eca9052a9f6caad4fd9f940884f3d35e32b5bca67b9b2",
+   "repository_format_file": "submission/covering_repository/57,13,03,03=137.txt",
+   "repository_format_sha256": "f4ec974188fe361f3788ed597f86fe4cbc08188c9e5cfeffbc7784dea55494bd",
+   "seed_file": "seeds/pg_57_13_5713_000.txt",
+   "seed_sha256": "1f7b3d07b6672f54b2dd8ca167db3d4ce6fcb3f0fc0689b62c9efb84c9c9a843",
+   "seed_blocks": 156,
+   "seed_command": "python reproduce/tools/pg_seeds.py 57 13 3 OUTDIR --q 5 --steps 600000 --bonus 0,1,2.5 --seed 5713",
+   "seed_command_note": "COUNT=3 permits 30 annealing attempts; the original screen used COUNT>=2. The first successful attempt, written as seed 000, does not depend on COUNT once enough attempts are allowed.",
+   "search_command": "covsearch search --v 57 --k 13 --t 3 --child SEEDFILE --target 1 --seconds 5 --threads 1 --dir RUNDIR --report 9999",
+   "search_engine_seed": 1,
+   "search_defaults": "weighted local search (--algo wls), triple weights raised only at local minima (--local-min 1), halved when the largest reaches 8 (--wcap 8), tabu tenure 7: the defaults of this build",
+   "found_after_wall_seconds": 0.41,
+   "found_at_step": 54675,
+   "date_found": "2026-12-23",
+   "engine_build": "Dec 23 2026 05:18:34 msvc 194435230",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "archived_binary": "seed and covering byte-identical",
+    "rebuilt_from_reproduce/src": "seed and covering byte-identical",
+    "reproduce.ps1": "passed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods)",
+    "check_pairs.py": "COVERING",
+    "user_reported_external": "GPT-6.2 Sol (OpenAI, through ChatGPT), two exhaustive methods, without the project's software; reported by the author, not part of this package"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (archived build, 2026-12-23)",
+    "screen_that_found_this_covering": "Claude Opus 5.5",
+    "verifier_verify.py": "Claude Opus 5.6",
+    "verifier_check_pairs.py": "Claude Opus 5.5",
+    "reproduction_and_audit": "Claude Opus 5.5",
+    "direction": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111598",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+  },
+  {
+   "parameters": [
+    69,
+    15,
+    3
+   ],
+   "blocks": 146,
+   "previous_best": 148,
+   "previous_best_source": "implied by C(70,15,3) <= 148, Korol, Zenodo 10.5281/zenodo.25539694 (2026-12-22); 149 listed directly on coveringrepository.com 2026-12-23",
+   "covering_file": "coverings/C_69_15_3_146.txt",
+   "covering_sha256": "13d28a018b4e127db655aed028c96ed6c578086ad76f3e07f13a5ea4d976415d",
+   "repository_format_file": "submission/covering_repository/69,15,03,03=146.txt",
+   "repository_format_sha256": "60fa6baa51b7f8fba9de62a4d6921eefa3a7b4901ecf423420026cbcbe1ae82e",
+   "seed_file": "seeds/pg_69_15_6915_000.txt",
+   "seed_sha256": "79c38177fe9545a19d21696db057516c2aa2b462770adeef01df0641acfb18c1",
+   "seed_blocks": 156,
+   "seed_command": "python reproduce/tools/pg_seeds.py 69 15 3 OUTDIR --q 5 --steps 600000 --bonus 0,1,2.5 --seed 6915",
+   "seed_command_note": "COUNT=3 permits 30 annealing attempts; the original screen used COUNT>=2. The first successful attempt, written as seed 000, does not depend on COUNT once enough attempts are allowed.",
+   "search_command": "covsearch search --v 69 --k 15 --t 3 --child SEEDFILE --target 1 --seconds 5 --threads 1 --dir RUNDIR --report 9999",
+   "search_engine_seed": 1,
+   "search_defaults": "weighted local search (--algo wls), triple weights raised only at local minima (--local-min 1), halved when the largest reaches 8 (--wcap 8), tabu tenure 7: the defaults of this build",
+   "found_after_wall_seconds": 0.11,
+   "found_at_step": 1646,
+   "date_found": "2026-12-23",
+   "engine_build": "Dec 23 2026 05:18:34 msvc 194435230",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "archived_binary": "seed and covering byte-identical",
+    "rebuilt_from_reproduce/src": "seed and covering byte-identical",
+    "reproduce.ps1": "passed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods)",
+    "check_pairs.py": "COVERING",
+    "user_reported_external": "GPT-6.2 Sol (OpenAI, through ChatGPT), two exhaustive methods, without the project's software; reported by the author, not part of this package"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (archived build, 2026-12-23)",
+    "screen_that_found_this_covering": "Claude Opus 5.5",
+    "verifier_verify.py": "Claude Opus 5.6",
+    "verifier_check_pairs.py": "Claude Opus 5.5",
+    "reproduction_and_audit": "Claude Opus 5.5",
+    "direction": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111779",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+  },
+  {
+   "parameters": [
+    75,
+    17,
+    3
+   ],
+   "blocks": 142,
+   "previous_best": 143,
+   "previous_best_source": "coveringrepository.com 2026-12-23",
+   "covering_file": "coverings/C_75_17_3_142.txt",
+   "covering_sha256": "9db8e99365096dcbf615a72321cf082fc3b6d7d0a0338431a8b636f2e23562d3",
+   "repository_format_file": "submission/covering_repository/75,17,03,03=142.txt",
+   "repository_format_sha256": "52de92906e3c719f7817590016529df94c673ba8db7304ab6c086d3aa9d8a8b8",
+   "seed_file": "seeds/pg_75_17_7517_000.txt",
+   "seed_sha256": "4f62200e0a56acb6295757c2da9fbf4d06be7183a619b61c3df1b9eaee5d95e4",
+   "seed_blocks": 156,
+   "seed_command": "python reproduce/tools/pg_seeds.py 75 17 3 OUTDIR --q 5 --steps 600000 --bonus 0,1,2.5 --seed 7517",
+   "seed_command_note": "COUNT=3 permits 30 annealing attempts; the original screen used COUNT>=2. The first successful attempt, written as seed 000, does not depend on COUNT once enough attempts are allowed.",
+   "search_command": "covsearch search --v 75 --k 17 --t 3 --child SEEDFILE --target 1 --seconds 5 --threads 1 --dir RUNDIR --report 9999",
+   "search_engine_seed": 1,
+   "search_defaults": "weighted local search (--algo wls), triple weights raised only at local minima (--local-min 1), halved when the largest reaches 8 (--wcap 8), tabu tenure 7: the defaults of this build",
+   "found_after_wall_seconds": 0.24,
+   "found_at_step": 7805,
+   "date_found": "2026-12-23",
+   "engine_build": "Dec 23 2026 05:18:34 msvc 194435230",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "archived_binary": "seed and covering byte-identical",
+    "rebuilt_from_reproduce/src": "seed and covering byte-identical",
+    "reproduce.ps1": "passed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods)",
+    "check_pairs.py": "COVERING",
+    "user_reported_external": "GPT-6.2 Sol (OpenAI, through ChatGPT), two exhaustive methods, without the project's software; reported by the author, not part of this package"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (archived build, 2026-12-23)",
+    "screen_that_found_this_covering": "Claude Opus 5.5",
+    "verifier_verify.py": "Claude Opus 5.6",
+    "verifier_check_pairs.py": "Claude Opus 5.5",
+    "reproduction_and_audit": "Claude Opus 5.5",
+    "direction": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111950",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+  }
+ ],
+ "release_date": "2026-12-23",
+ "repository": "https://github.com/luizbizzio/covering-designs"
+}
