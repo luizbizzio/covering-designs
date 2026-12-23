@@ -19,3 +19,16 @@ commit. To publish the release, run from the repository root:
        gh release create v1.0.0 --title "v1.0.0: four improved covering design upper bounds" --notes-file submission/RELEASE_NOTES.md
 
 If any file changes after the release, publish a new version (v1.0.1) instead of moving the tag.
+
+## Version 1.1.0
+
+From the root of the repository, after the package has been copied in and committed to `main`:
+
+    sha256sum -c SHA256SUMS
+    python reproduce/reproduce_v1_1.py PATH/TO/covsearch WORKDIR
+    git tag -a v1.1.0 -m "v1.1.0: five further covering design upper bounds"
+    git push origin main v1.1.0
+    gh release create v1.1.0 --title "v1.1.0: five further covering design upper bounds" --notes-file submission/RELEASE_NOTES.md
+
+Zenodo archives the release as a new version under the concept DOI 10.5281/zenodo.25555549. The tag `v1.0.0`
+and its release are not moved.

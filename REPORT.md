@@ -2,6 +2,9 @@
 
 Luiz Bizzio (Independent Researcher, ORCID [0009-0007-3653-0926](https://orcid.org/0009-0007-3653-0926))
 
+*This is the report of version 1.0.0, unchanged. Version 1.1.0 improves C(57,13,3) and C(75,17,3) further and adds three
+further bounds; see `REPORT_v1.1.0.md`.*
+
 *Version 1.0.0, 2026-12-23. The four coverings are published on the Covering Repository under the author's name:
 C(56,13,3) [https://coveringrepository.com/history.aspx?id=111597](https://coveringrepository.com/history.aspx?id=111597), C(57,13,3) [https://coveringrepository.com/history.aspx?id=111598](https://coveringrepository.com/history.aspx?id=111598), C(69,15,3) [https://coveringrepository.com/history.aspx?id=111779](https://coveringrepository.com/history.aspx?id=111779), C(75,17,3) [https://coveringrepository.com/history.aspx?id=111950](https://coveringrepository.com/history.aspx?id=111950).*
 

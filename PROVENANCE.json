@@ -1,5 +1,5 @@
 {
- "package": "covering-designs v1.0.0",
+ "package": "covering-designs v1.1.0",
  "coverings": [
   {
    "parameters": [
@@ -48,7 +48,9 @@
     "direction": "Luiz Bizzio"
    },
    "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111597",
-   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)",
+   "version_added": "1.0.0",
+   "status_in_v1.1.0": "current; still the record on the Covering Repository on 2026-12-23"
   },
   {
    "parameters": [
@@ -97,7 +99,9 @@
     "direction": "Luiz Bizzio"
    },
    "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111598",
-   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)",
+   "version_added": "1.0.0",
+   "status_in_v1.1.0": "superseded in v1.1.0 by C(57,13,3) <= 136; file kept unchanged. Still listed on the Covering Repository as a historical improvement (Record = No since 2026-12-23)"
   },
   {
    "parameters": [
@@ -146,7 +150,9 @@
     "direction": "Luiz Bizzio"
    },
    "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111779",
-   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)",
+   "version_added": "1.0.0",
+   "status_in_v1.1.0": "current; still the record on the Covering Repository on 2026-12-23"
   },
   {
    "parameters": [
@@ -195,9 +201,435 @@
     "direction": "Luiz Bizzio"
    },
    "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111950",
-   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)"
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio (reported by the author)",
+   "version_added": "1.0.0",
+   "status_in_v1.1.0": "superseded in v1.1.0 by C(75,17,3) <= 141; file kept unchanged. Still listed on the Covering Repository as a historical improvement (Record = No since 2026-12-23)"
+  },
+  {
+   "parameters": [
+    57,
+    13,
+    3
+   ],
+   "blocks": 136,
+   "version_added": "1.1.0",
+   "status_in_v1.1.0": "current",
+   "previous_best": 137,
+   "previous_best_source": "coveringrepository.com, Luiz Bizzio 2026-12-23 (v1.0.0 of this package)",
+   "coveringrepository_live_2026-12-23": {
+    "upper": 137,
+    "lower": 119,
+    "read_by": "the author"
+   },
+   "covering_file": "coverings/C_57_13_3_136.txt",
+   "covering_sha256": "ffc1f44d2f52d35d0a82ed1f033a869a4607843c09befd8b812c8dd79ae428e4",
+   "repository_format_file": "submission/covering_repository/57,13,03,03=136.txt",
+   "repository_format_sha256": "7b8d6784e32e0d04b338a3cf5f0fd62fe93a5b53ff990d8b9b1004fa00a0d42b",
+   "construction_chain": [
+    {
+     "step": "seed",
+     "file": "seeds/v1.1/seed_57_13.txt",
+     "sha256": "3a2050038785846dfd9cfe12f908a1318c48189393cfda8684fcf92b1da06690",
+     "blocks": 155,
+     "construction": "planes of PG(3,5) with point weights in {0,1,2} summing to 57; simulated annealing (tools/pg_seeds.py annealer, 600000 steps, cost exponent 0.7, weight-2 reward 2.5) then tabu repair so every plane has weight <= 13; every plane of weight >= 3 becomes a block, padded with random labels",
+     "random_key": "random.Random(55000 + 1000*57 + 10*10 + 7) = random.Random(112107); cost exponent fixed at 0.7, reward drawn from it",
+     "points_of_weight_2": 2,
+     "plane_weights": "2:1, 3:3, 7:4, 8:34, 12:26, 13:88 (the plane of weight 2 gives no block)"
+    },
+    {
+     "step": "search",
+     "command": "covsearch search --v 57 --k 13 --t 3 --target 1 --max-steps 449536 --threads 1 --seed 1 --dir RUNDIR --report 9999 --checkpoint 9999 --child seeds/v1.1/seed_57_13.txt",
+     "search_settings": "weight cap 8, weights raised only at local minima (the defaults of the v1.0.0 build)",
+     "found_at_step": 420938,
+     "found_after_wall_seconds_original": 3.65,
+     "file": "coverings/C_57_13_3_136.txt",
+     "sha256": "ffc1f44d2f52d35d0a82ed1f033a869a4607843c09befd8b812c8dd79ae428e4",
+     "blocks": 136,
+     "steps_allowed_note": "449536 is the total step count of the original 4-second run; the replay stops there"
+    }
+   ],
+   "found_in": "phase 2, campaign 1 (2026-12-23 08:08-08:29 UTC), job B2:320 (job_B2('power', 0.7, 57, 13, 10)); original run limited to 4 s",
+   "engine_build_original": "Dec 23 2026 05:18:34 msvc 194435230 (archived v1.0.0 build)",
+   "engine_seed": 1,
+   "threads": 1,
+   "date_found": "2026-12-23",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "script": "reproduce/reproduce_v1_1.py",
+    "result": "every seed, intermediate and covering byte-identical with three engines: the archived v1.0.0 binary, the phase-2 build that found it, and a fresh build of reproduce/src",
+    "stopping": "by step count (--max-steps), so independent of machine speed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods), verification/results/C_57_13_3_136.verify.json",
+    "check_pairs.py": "COVERING",
+    "repository_format_file": "VALID and COVERING with both programs",
+    "canonical_sha256": "ffc1f44d2f52d35d0a82ed1f033a869a4607843c09befd8b812c8dd79ae428e4"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (v1.0.0 code, unchanged)",
+    "phase_2_experiments_and_scripts": "Claude Opus 5.5",
+    "verification_reproduction_audit": "Claude Opus 5.5",
+    "direction_live_check_approval": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111598",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio, through WSV; Record = Yes, Free for all = Yes, no co-authors (reported by the author)",
+   "source_attribution": "own work: every seed and intermediate is generated from nothing by reproduce/reproduce_v1_1.py; no third-party covering was used as input"
+  },
+  {
+   "parameters": [
+    58,
+    13,
+    3
+   ],
+   "blocks": 142,
+   "version_added": "1.1.0",
+   "status_in_v1.1.0": "current",
+   "previous_best": 143,
+   "previous_best_source": "V. Korol, Zenodo 10.5281/zenodo.25539694 (2026-12-22), records.csv; the file itself was not verified here. coveringrepository.com lists 146 (author's live check 2026-12-23)",
+   "coveringrepository_live_2026-12-23": {
+    "upper": 146,
+    "lower": 130,
+    "read_by": "the author"
+   },
+   "covering_file": "coverings/C_58_13_3_142.txt",
+   "covering_sha256": "2bb397d7be49f9ac5bdeb9b27f467e6aa92d3382785b8e3741f22ddf44c2752e",
+   "repository_format_file": "submission/covering_repository/58,13,03,03=142.txt",
+   "repository_format_sha256": "a81f8d7bc6fed32e1d80b49df0f8acee230665aac3024cb7967fb71110b53eb7",
+   "construction_chain": [
+    {
+     "step": "seed",
+     "file": "seeds/v1.1/seed_58_13.txt",
+     "sha256": "cb56d175f578f656c5c6f93494748439e5701a87013ae949659f9bfe4bf23b94",
+     "blocks": 156,
+     "construction": "planes of PG(3,5) with point weights in {0,1,2} summing to 58; simulated annealing (tools/pg_seeds.py annealer, 600000 steps, cost exponent 1.4, weight-2 reward 1.0) then tabu repair so every plane has weight <= 13; every plane of weight >= 3 becomes a block, padded with random labels",
+     "random_key": "random.Random(zlib.crc32(b'C2/5/58/13/15')); cost exponent and reward drawn from it",
+     "points_of_weight_2": 1,
+     "plane_weights": "3:3, 8:40, 13:113"
+    },
+    {
+     "step": "search",
+     "command": "covsearch search --v 58 --k 13 --t 3 --target 1 --max-steps 546000 --threads 1 --seed 1 --dir RUNDIR --report 9999 --checkpoint 9999 --child seeds/v1.1/seed_58_13.txt --wcap 1048576 --local-min 0",
+     "search_settings": "--wcap 1048576 --local-min 0: triple weights raised after every move and never halved",
+     "found_at_step": 35586,
+     "found_after_wall_seconds_original": 0.29,
+     "file": "coverings/C_58_13_3_142.txt",
+     "sha256": "2bb397d7be49f9ac5bdeb9b27f467e6aa92d3382785b8e3741f22ddf44c2752e",
+     "blocks": 142
+    }
+   ],
+   "found_in": "phase 2, campaign 2 (2026-12-23 08:55-09:29 UTC), job C2:840",
+   "engine_build_original": "Dec 23 2026 09:41:22 msvc 194435230 (phase-2 build)",
+   "engine_seed": 1,
+   "threads": 1,
+   "date_found": "2026-12-23",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "script": "reproduce/reproduce_v1_1.py",
+    "result": "every seed, intermediate and covering byte-identical with three engines: the archived v1.0.0 binary, the phase-2 build that found it, and a fresh build of reproduce/src",
+    "stopping": "by step count (--max-steps), so independent of machine speed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods), verification/results/C_58_13_3_142.verify.json",
+    "check_pairs.py": "COVERING",
+    "repository_format_file": "VALID and COVERING with both programs",
+    "canonical_sha256": "2bb397d7be49f9ac5bdeb9b27f467e6aa92d3382785b8e3741f22ddf44c2752e"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (v1.0.0 code, unchanged)",
+    "phase_2_experiments_and_scripts": "Claude Opus 5.5",
+    "verification_reproduction_audit": "Claude Opus 5.5",
+    "direction_live_check_approval": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111599",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio, through WSV; Record = Yes, Free for all = Yes, no co-authors (reported by the author)",
+   "source_attribution": "own work: every seed and intermediate is generated from nothing by reproduce/reproduce_v1_1.py; no third-party covering was used as input"
+  },
+  {
+   "parameters": [
+    65,
+    17,
+    3
+   ],
+   "blocks": 83,
+   "version_added": "1.1.0",
+   "status_in_v1.1.0": "current",
+   "previous_best": 84,
+   "previous_best_source": "LJCR (La Jolla Covering Repository), as credited in the Covering Repository history of the cell (author's live check 2026-12-23)",
+   "coveringrepository_live_2026-12-23": {
+    "upper": 84,
+    "lower": 77,
+    "read_by": "the author"
+   },
+   "covering_file": "coverings/C_65_17_3_83.txt",
+   "covering_sha256": "c7e9135de23a287c1887adec7929dc8661acda4e3ef97cfcfc02754514fed9b0",
+   "repository_format_file": "submission/covering_repository/65,17,03,03=83.txt",
+   "repository_format_sha256": "9955c671d92547a6d750cdbf42da4858beb5dee1ef6b5c5b36ec746c9cd24793",
+   "construction_chain": [
+    {
+     "step": "seed",
+     "file": "seeds/v1.1/seed_65_17.txt",
+     "sha256": "a9b35cb2058839d9add207186ee0b228fa161a8cca544b55e6a9b5bd3a59f92c",
+     "blocks": 85,
+     "construction": "planes of PG(3,4) with point weights in {0,1,2} summing to 65; simulated annealing (tools/pg_seeds.py annealer, 600000 steps, cost exponent 1.0, weight-2 reward 1.0) then tabu repair so every plane has weight <= 17; every plane of weight >= 3 becomes a block, padded with random labels",
+     "random_key": "random.Random(zlib.crc32(b'B6/4/65/17/1')); cost exponent and reward drawn from it",
+     "points_of_weight_2": 2,
+     "plane_weights": "9:2, 13:16, 17:67"
+    },
+    {
+     "step": "search",
+     "command": "covsearch search --v 65 --k 17 --t 3 --target 1 --max-steps 244000 --threads 1 --seed 1 --dir RUNDIR --report 9999 --checkpoint 9999 --child seeds/v1.1/seed_65_17.txt --wcap 1048576 --local-min 0",
+     "search_settings": "--wcap 1048576 --local-min 0: triple weights raised after every move and never halved",
+     "found_at_step": 20493,
+     "found_after_wall_seconds_original": 0.18,
+     "file": "coverings/C_65_17_3_83.txt",
+     "sha256": "c7e9135de23a287c1887adec7929dc8661acda4e3ef97cfcfc02754514fed9b0",
+     "blocks": 83
+    }
+   ],
+   "found_in": "phase 2, campaign 2, job B6:1770",
+   "engine_build_original": "Dec 23 2026 09:41:22 msvc 194435230 (phase-2 build)",
+   "engine_seed": 1,
+   "threads": 1,
+   "date_found": "2026-12-23",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "script": "reproduce/reproduce_v1_1.py",
+    "result": "every seed, intermediate and covering byte-identical with three engines: the archived v1.0.0 binary, the phase-2 build that found it, and a fresh build of reproduce/src",
+    "stopping": "by step count (--max-steps), so independent of machine speed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods), verification/results/C_65_17_3_83.verify.json",
+    "check_pairs.py": "COVERING",
+    "repository_format_file": "VALID and COVERING with both programs",
+    "canonical_sha256": "c7e9135de23a287c1887adec7929dc8661acda4e3ef97cfcfc02754514fed9b0"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (v1.0.0 code, unchanged)",
+    "phase_2_experiments_and_scripts": "Claude Opus 5.5",
+    "verification_reproduction_audit": "Claude Opus 5.5",
+    "direction_live_check_approval": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111940",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio, through WSV; Record = Yes, Free for all = Yes, no co-authors (reported by the author)",
+   "source_attribution": "own work: every seed and intermediate is generated from nothing by reproduce/reproduce_v1_1.py; no third-party covering was used as input"
+  },
+  {
+   "parameters": [
+    76,
+    17,
+    3
+   ],
+   "blocks": 143,
+   "version_added": "1.1.0",
+   "status_in_v1.1.0": "current",
+   "previous_best": 144,
+   "previous_best_source": "coveringrepository.com, F. Atzeni (author's live check 2026-12-23)",
+   "coveringrepository_live_2026-12-23": {
+    "upper": 144,
+    "lower": 126,
+    "read_by": "the author"
+   },
+   "covering_file": "coverings/C_76_17_3_143.txt",
+   "covering_sha256": "72476db26eec39990e3f1457f263b5c6bfb211945e5aa7e59ed898200aa99428",
+   "repository_format_file": "submission/covering_repository/76,17,03,03=143.txt",
+   "repository_format_sha256": "6afae4f7901915527b4dd7ddd55989a69c351d97deec63dd237847b32dbf1bdb",
+   "construction_chain": [
+    {
+     "step": "seed of the source covering",
+     "file": "seeds/v1.1/pg_77_17_7717_000.txt",
+     "sha256": "de19f80ae0c68a2233f08d494e83fe4a0fa973b95084c7e3092ddec4aff700c7",
+     "blocks": 156,
+     "command": "python reproduce/tools/pg_seeds.py 77 17 3 OUTDIR --q 5 --steps 600000 --bonus 0,1,2.5 --seed 7717"
+    },
+    {
+     "step": "source covering C(77,17,3) <= 145 (intermediate, not claimed)",
+     "command": "covsearch search --v 77 --k 17 --t 3 --target 1 --max-steps 563755 --threads 1 --seed 1 --dir RUNDIR --report 9999 --checkpoint 9999 --child seeds/v1.1/pg_77_17_7717_000.txt",
+     "search_settings": "weight cap 8, weights raised only at local minima (the defaults of the v1.0.0 build)",
+     "found_at_step": 563755,
+     "found_after_wall_seconds_original": 4.98,
+     "origin": "session-2 PG(3,5) screen, 2026-12-23 (original run limited to 5 s)",
+     "file": "seeds/v1.1/C_77_17_3_145.txt",
+     "sha256": "eced776603b1ccb148929ae6e2be9f74a0cf2444342daa620f4a7e3efbee25af",
+     "blocks": 145
+    },
+    {
+     "step": "point deletion",
+     "rule": "delete the point of smallest degree (ties: smallest label); in each block through it put a random point not already in the block; relabel to 1..76",
+     "random_key": "random.Random(zlib.crc32(b'B4d/C_77_17_3_145.txt/min'))",
+     "file": "seeds/v1.1/seed_76_17.txt",
+     "sha256": "357570290007c4ccc513fea80d73d20e4a426f4a302db58e2132aeab5fe1a3f7",
+     "blocks": 145
+    },
+    {
+     "step": "search",
+     "command": "covsearch search --v 76 --k 17 --t 3 --target 1 --max-steps 1380000 --threads 1 --seed 1 --dir RUNDIR --report 9999 --checkpoint 9999 --child seeds/v1.1/seed_76_17.txt --wcap 1048576 --local-min 0",
+     "search_settings": "--wcap 1048576 --local-min 0: triple weights raised after every move and never halved",
+     "found_at_step": 1172467,
+     "found_after_wall_seconds_original": 10.94,
+     "file": "coverings/C_76_17_3_143.txt",
+     "sha256": "72476db26eec39990e3f1457f263b5c6bfb211945e5aa7e59ed898200aa99428",
+     "blocks": 143
+    }
+   ],
+   "found_in": "phase 2, campaign 2, job B4:447",
+   "engine_build_original": "Dec 23 2026 09:41:22 msvc 194435230 (phase-2 build)",
+   "engine_seed": 1,
+   "threads": 1,
+   "date_found": "2026-12-23",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "script": "reproduce/reproduce_v1_1.py",
+    "result": "every seed, intermediate and covering byte-identical with three engines: the archived v1.0.0 binary, the phase-2 build that found it, and a fresh build of reproduce/src",
+    "stopping": "by step count (--max-steps), so independent of machine speed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods), verification/results/C_76_17_3_143.verify.json",
+    "check_pairs.py": "COVERING",
+    "repository_format_file": "VALID and COVERING with both programs",
+    "canonical_sha256": "72476db26eec39990e3f1457f263b5c6bfb211945e5aa7e59ed898200aa99428"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (v1.0.0 code, unchanged)",
+    "phase_2_experiments_and_scripts": "Claude Opus 5.5",
+    "verification_reproduction_audit": "Claude Opus 5.5",
+    "direction_live_check_approval": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111951",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio, through WSV; Record = Yes, Free for all = Yes, no co-authors (reported by the author)",
+   "source_attribution": "own work: every seed and intermediate is generated from nothing by reproduce/reproduce_v1_1.py; no third-party covering was used as input"
+  },
+  {
+   "parameters": [
+    75,
+    17,
+    3
+   ],
+   "blocks": 141,
+   "version_added": "1.1.0",
+   "status_in_v1.1.0": "current",
+   "previous_best": 142,
+   "previous_best_source": "coveringrepository.com, Luiz Bizzio 2026-12-23 (v1.0.0 of this package)",
+   "coveringrepository_live_2026-12-23": {
+    "upper": 142,
+    "lower": 120,
+    "read_by": "the author"
+   },
+   "covering_file": "coverings/C_75_17_3_141.txt",
+   "covering_sha256": "3754c8ba331e704e979875bbff17820e4b35a03017cb8ae1cc68f5d471f3dc3f",
+   "repository_format_file": "submission/covering_repository/75,17,03,03=141.txt",
+   "repository_format_sha256": "845979e04cc977a17fac9f326988db90fcc023a6980d1f4ee3e203c9301dc370",
+   "construction_chain": [
+    {
+     "step": "source covering C(77,17,3) <= 145",
+     "note": "the same two steps as for C(76,17,3) <= 143",
+     "file": "seeds/v1.1/C_77_17_3_145.txt",
+     "sha256": "eced776603b1ccb148929ae6e2be9f74a0cf2444342daa620f4a7e3efbee25af",
+     "blocks": 145
+    },
+    {
+     "step": "point deletion",
+     "rule": "delete the point of largest degree (ties: smallest label); random replacement points; relabel",
+     "random_key": "random.Random(zlib.crc32(b'C_77_17_3_145.txt/max'))",
+     "origin": "phase 2, campaign 1, job B3:185",
+     "file": "seeds/v1.1/seed_76_17_from_77_max.txt",
+     "sha256": "cf619c46cb2d0c040e532bb741112599fbc4e732e5978e0f91d964f50b4e42ad",
+     "blocks": 145
+    },
+    {
+     "step": "intermediate C(76,17,3) <= 144 (ties F. Atzeni; not claimed)",
+     "command": "covsearch search --v 76 --k 17 --t 3 --target 1 --max-steps 531183 --threads 1 --seed 1 --dir RUNDIR --report 9999 --checkpoint 9999 --child seeds/v1.1/seed_76_17_from_77_max.txt",
+     "search_settings": "weight cap 8, weights raised only at local minima (the defaults of the v1.0.0 build)",
+     "found_at_step": 531183,
+     "found_after_wall_seconds_original": 6.05,
+     "file": "seeds/v1.1/C_76_17_3_144.txt",
+     "sha256": "847c25e65abcb394c86f4ba0f7ec53f7c39347a05f5b5c806a537d8d694baeaa",
+     "blocks": 144
+    },
+    {
+     "step": "point deletion",
+     "rule": "delete a uniformly random point; random replacement points; relabel to 1..75",
+     "random_key": "random.Random(zlib.crc32(b'B4d/C_76_17_3_144.txt/random'))",
+     "file": "seeds/v1.1/seed_75_17.txt",
+     "sha256": "ce9ddf687e73cc01e604c20dd30b4120d4fff806235f3a8b8a5275b7564cbbdb",
+     "blocks": 144
+    },
+    {
+     "step": "search",
+     "command": "covsearch search --v 75 --k 17 --t 3 --target 1 --max-steps 1221000 --threads 1 --seed 1 --dir RUNDIR --report 9999 --checkpoint 9999 --child seeds/v1.1/seed_75_17.txt --wcap 1048576 --local-min 0",
+     "search_settings": "--wcap 1048576 --local-min 0: triple weights raised after every move and never halved",
+     "found_at_step": 622115,
+     "found_after_wall_seconds_original": 5.43,
+     "file": "coverings/C_75_17_3_141.txt",
+     "sha256": "3754c8ba331e704e979875bbff17820e4b35a03017cb8ae1cc68f5d471f3dc3f",
+     "blocks": 141
+    }
+   ],
+   "found_in": "phase 2, campaign 2, job B4:464",
+   "engine_build_original": "Dec 23 2026 09:41:22 msvc 194435230 (phase-2 build)",
+   "engine_seed": 1,
+   "threads": 1,
+   "date_found": "2026-12-23",
+   "hardware": "Intel Core Ultra 9 285H, 16 threads, 32 GB, Windows 11; MSVC 19.44",
+   "software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0, CMake 4.4.4, MSVC 19.44 (Visual Studio 2022 Build Tools)",
+   "reproduction": {
+    "date": "2026-12-23",
+    "script": "reproduce/reproduce_v1_1.py",
+    "result": "every seed, intermediate and covering byte-identical with three engines: the archived v1.0.0 binary, the phase-2 build that found it, and a fresh build of reproduce/src",
+    "stopping": "by step count (--max-steps), so independent of machine speed"
+   },
+   "verification": {
+    "verify.py": "VALID (two exhaustive methods), verification/results/C_75_17_3_141.verify.json",
+    "check_pairs.py": "COVERING",
+    "repository_format_file": "VALID and COVERING with both programs",
+    "canonical_sha256": "3754c8ba331e704e979875bbff17820e4b35a03017cb8ae1cc68f5d471f3dc3f"
+   },
+   "contributions": {
+    "search_program_and_seed_generator": "Claude Opus 5.6 (v1.0.0 code, unchanged)",
+    "phase_2_experiments_and_scripts": "Claude Opus 5.5",
+    "verification_reproduction_audit": "Claude Opus 5.5",
+    "direction_live_check_approval": "Luiz Bizzio"
+   },
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111950",
+   "covering_repository_published": "2026-12-23, under the name Luiz Bizzio, through WSV; Record = Yes, Free for all = Yes, no co-authors (reported by the author)",
+   "source_attribution": "own work: every seed and intermediate is generated from nothing by reproduce/reproduce_v1_1.py; no third-party covering was used as input"
   }
  ],
  "release_date": "2026-12-23",
- "repository": "https://github.com/luizbizzio/covering-designs"
+ "repository": "https://github.com/luizbizzio/covering-designs",
+ "previous_version": {
+  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25555550",
+  "git_tag": "v1.0.0",
+  "commit": "90960f39470932af5902cb42b9ad501768c05a2f",
+  "note": "The coverings, seeds, verifier output and code of v1.0.0 are kept unchanged; its documents gain v1.1.0 sections. Two of its four bounds are improved here."
+ },
+ "covering_repository_summary": {
+  "date": "2026-12-23",
+  "source": "the author's account page on coveringrepository.com, reported by the author (screenshot shown to the assistant)",
+  "entries_by_the_author": 9,
+  "current_records": [
+   "C(56,13,3)=133",
+   "C(57,13,3)=136",
+   "C(58,13,3)=142",
+   "C(65,17,3)=83",
+   "C(69,15,3)=146",
+   "C(75,17,3)=141",
+   "C(76,17,3)=143"
+  ],
+  "historical_improvements_no_longer_records": [
+   "C(57,13,3)=137",
+   "C(75,17,3)=142"
+  ],
+  "free_for_all": "all 9",
+  "co_authors": "none listed",
+  "note": "history.aspx ids are per cell: id=111598 and id=111950 hold both the v1.0.0 and the v1.1.0 entries of their cells"
+ }
 }

@@ -1,5 +1,5 @@
 #!/bin/sh
-# Rebuilds the four coverings on Linux or macOS. Exact reproduction was verified only with MSVC on
+# Rebuilds the four v1.0.0 and five v1.1.0 coverings on Linux or macOS. Exact reproduction was verified only with MSVC on
 # Windows (reproduce.ps1). Another compiler may follow a different search path; any cover it prints
 # is still checked by verify.py, and the published files never depend on this script.
 set -e
@@ -20,3 +20,5 @@ for c in "56 13 133" "57 13 137" "69 15 146" "75 17 142"; do
   cmp -s "$d/canonical.txt" "$pkg/coverings/C_${v}_${k}_3_${b}.txt" && m=yes || m=no
   echo "C($v,$k,3): smallest cover $best (published $b), seed identical=$sm, cover identical=$m"
 done
+rm -rf "$work/v1_1"
+python3 "$here/reproduce_v1_1.py" "$exe" "$work/v1_1" || true

@@ -1,4 +1,4 @@
-# Rebuilds the four coverings from nothing and checks them against the published files.
+# Rebuilds the four v1.0.0 coverings and the five v1.1.0 coverings from nothing and checks them against the published files.
 # Tested on Windows 11, MSVC 19.44 (Visual Studio 2022 Build Tools), CMake 4.4, Python 3.13.17,
 # numpy 2.4.2, numba 0.64.0. Run from this folder:  powershell -ExecutionPolicy Bypass -File reproduce.ps1
 $ErrorActionPreference = "Stop"
@@ -33,4 +33,11 @@ foreach ($c in $cases) {
     Write-Host "C($v,$k,3) <= ${b}: seed identical=$same, cover identical to published file=$match"
     if (-not ($same -and $match)) { $fail++ }
 }
-if ($fail) { Write-Host "$fail case(s) differ"; exit 1 } else { Write-Host "all four reproduced exactly" }
+if ($fail) { Write-Host "$fail case(s) differ" } else { Write-Host "all four reproduced exactly" }
+
+# version 1.1.0: five coverings, every search stopped by step count (needs an empty work folder)
+$w11 = Join-Path $work "v1_1"
+if (Test-Path $w11) { Remove-Item -Recurse -Force $w11 }
+python (Join-Path $here "reproduce_v1_1.py") $exe $w11
+if ($LASTEXITCODE -ne 0) { $fail++ }
+if ($fail) { exit 1 }

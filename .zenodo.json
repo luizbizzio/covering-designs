@@ -1,7 +1,7 @@
 {
-  "title": "Four improved upper bounds for triple covering numbers: C(56,13,3) <= 133, C(57,13,3) <= 137, C(69,15,3) <= 146, C(75,17,3) <= 142",
+  "title": "Improved upper bounds for triple covering numbers, version 1.1.0: C(57,13,3) <= 136, C(58,13,3) <= 142, C(65,17,3) <= 83, C(75,17,3) <= 141, C(76,17,3) <= 143, with C(56,13,3) <= 133 and C(69,15,3) <= 146",
   "upload_type": "dataset",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Bizzio, Luiz",
@@ -9,7 +9,7 @@
       "orcid": "0009-0007-3653-0926"
     }
   ],
-  "description": "<p>A (v,k,t) covering design is a family of k-element blocks of a v-set such that every t-subset lies in some block; C(v,k,t) is the least number of blocks. This dataset gives explicit (v,k,3) coverings with 133, 137, 146 and 142 blocks for (v,k) = (56,13), (57,13), (69,15) and (75,17). They improve the best publicly known upper bounds as of 2026-12-23 (136, 142, 148 and 143) and are published on the Covering Repository (coveringrepository.com). These are upper bounds only; none is claimed to be optimal.</p><p>Construction: planes of PG(3,5) with point weights in {0,1,2} give a 156-block covering, and weighted local search then removes blocks. Both are established techniques; no new algorithm is claimed.</p><p>Included: the coverings as plain text, two independent exhaustive verifiers (Python standard library, exact integer arithmetic), full source of the seed generator and the search program, a script that reproduces the four coverings byte for byte, provenance, SHA-256 hashes and a novelty audit listing every source checked.</p><p>Luiz Bizzio directed this work and is responsible for it. AI tools took part: Astra 6.3 (initial investigation and specification), Claude Opus 5.6 and Claude Opus 5.5 (Anthropic, through Claude Code; software, computations, audit and documents) and GPT-6.2 Sol (OpenAI, through ChatGPT; independent verification). See AI_DISCLOSURE.md for each contribution.</p>",
+  "description": "<p>A (v,k,t) covering design is a family of k-element blocks of a v-set such that every t-subset lies in some block; C(v,k,t) is the least number of blocks.</p><p><b>Version 1.1.0</b> adds explicit (v,k,3) coverings with 136, 142, 83, 141 and 143 blocks for (v,k) = (57,13), (58,13), (65,17), (75,17) and (76,17). Each is one block below the best publicly known upper bound found on 2026-12-23 (137, 143, 84, 142 and 144; the values 137 and 142 are from version 1.0.0 of this dataset). Constructions: planes of PG(3,5) or PG(3,4) with point weights in {0,1,2}, or deletion of a point from a C(77,17,3) &lt;= 145 covering, then weighted local search. A step-limited script reproduces every seed, intermediate and covering byte for byte. The coverings, seeds, verifier output and code of version 1.0.0 (C(56,13,3) &lt;= 133, C(57,13,3) &lt;= 137, C(69,15,3) &lt;= 146, C(75,17,3) &lt;= 142) are kept unchanged. All nine coverings are published on the Covering Repository (coveringrepository.com) under the author's name; the five of version 1.1.0 were accepted as records on 2026-12-23.</p><p>These are upper bounds only; none is claimed to be optimal. No new algorithm is claimed: plane constructions in projective space, point deletion and weighted local search are established techniques.</p><p>Included: the coverings as plain text and in Covering Repository format, two independent exhaustive verifiers (Python standard library, exact integer arithmetic), full source of the seed generator and the search program, reproduction scripts, provenance, SHA-256 hashes and novelty audits listing every source checked.</p><p>Luiz Bizzio directed this work and is responsible for it. AI tools took part: Astra 6.3 (initial investigation and specification), Claude Opus 5.6 and Claude Opus 5.5 (Anthropic, through Claude Code; software, computations, audit and documents; version 1.1.0 by Claude Opus 5.5) and GPT-6.2 Sol (OpenAI, through ChatGPT; independent verification for version 1.0.0). See AI_DISCLOSURE.md for each contribution.</p>",
   "license": "cc-by-4.0",
   "keywords": [
     "covering design",
@@ -25,6 +25,11 @@
       "relation": "isSupplementTo",
       "resource_type": "software",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25555550",
+      "relation": "isNewVersionOf",
+      "resource_type": "dataset"
     },
     {
       "identifier": "https://coveringrepository.com/history.aspx?id=111597",
@@ -51,6 +56,24 @@
       "scheme": "url"
     },
     {
+      "identifier": "https://coveringrepository.com/history.aspx?id=111599",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coveringrepository.com/history.aspx?id=111940",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coveringrepository.com/history.aspx?id=111951",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
       "identifier": "10.5281/zenodo.24119701",
       "relation": "references",
       "resource_type": "dataset"
@@ -64,6 +87,12 @@
       "identifier": "arXiv:math/9502238",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/numaro-tech/numaro-results",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "url"
     }
   ],
   "notes": "Code under MIT, data under CC BY 4.0: see LICENSE.md.",

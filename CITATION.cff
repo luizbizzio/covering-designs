@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use these coverings, please cite them as below."
-title: "Four improved upper bounds for triple covering numbers: C(56,13,3) <= 133, C(57,13,3) <= 137, C(69,15,3) <= 146, C(75,17,3) <= 142"
+title: "Improved upper bounds for triple covering numbers, version 1.1.0: C(57,13,3) <= 136, C(58,13,3) <= 142, C(65,17,3) <= 83, C(75,17,3) <= 141, C(76,17,3) <= 143, with C(56,13,3) <= 133 and C(69,15,3) <= 146"
 type: dataset
-version: 1.0.0
+version: 1.1.0
 date-released: "2026-12-23"
-doi: 10.5281/zenodo.25555550
+doi: 10.5281/zenodo.25555549  # concept DOI (all versions)
 repository-code: "https://github.com/luizbizzio/covering-designs"
 url: "https://github.com/luizbizzio/covering-designs"
 authors:
@@ -23,8 +23,13 @@ keywords:
   - PG(3,5)
   - local search
 abstract: >-
-  Explicit (v,k,3) covering designs with 133, 137, 146 and 142 blocks for (v,k) = (56,13), (57,13),
-  (69,15) and (75,17), improving the best publicly known upper bounds as of 2026-12-23. Built from
+  Version 1.1.0 adds explicit (v,k,3) covering designs with 136, 142, 83, 141 and 143 blocks for
+  (v,k) = (57,13), (58,13), (65,17), (75,17) and (76,17), each one block below the best publicly known
+  upper bound found on 2026-12-23; two of them improve bounds of version 1.0.0. They come from weighted
+  PG(3,5) and PG(3,4) plane seeds and from point deletion, followed by weighted local search, and are
+  reproduced byte for byte by a step-limited script. Version 1.0.0 gave explicit coverings with 133, 137,
+  146 and 142 blocks for (v,k) = (56,13), (57,13), (69,15) and (75,17), improving the best publicly known
+  upper bounds as of 2026-12-23. Built from
   planes of PG(3,5) with point weights in {0,1,2}, then shortened by weighted local search. Includes
   two independent exact verifiers, source code with a byte-exact reproduction script, provenance and a
   novelty audit. The bounds are not claimed to be optimal. Software and computations were prepared
@@ -41,13 +46,22 @@ identifiers:
     description: "Covering Repository entry for C(56,13,3)"
   - type: url
     value: "https://coveringrepository.com/history.aspx?id=111598"
-    description: "Covering Repository entry for C(57,13,3)"
+    description: "Covering Repository history of C(57,13,3): 137 (v1.0.0) and 136 (v1.1.0)"
   - type: url
     value: "https://coveringrepository.com/history.aspx?id=111779"
     description: "Covering Repository entry for C(69,15,3)"
   - type: url
     value: "https://coveringrepository.com/history.aspx?id=111950"
-    description: "Covering Repository entry for C(75,17,3)"
+    description: "Covering Repository history of C(75,17,3): 142 (v1.0.0) and 141 (v1.1.0)"
+  - type: url
+    value: "https://coveringrepository.com/history.aspx?id=111599"
+    description: "Covering Repository entry for C(58,13,3)"
+  - type: url
+    value: "https://coveringrepository.com/history.aspx?id=111940"
+    description: "Covering Repository entry for C(65,17,3)"
+  - type: url
+    value: "https://coveringrepository.com/history.aspx?id=111951"
+    description: "Covering Repository entry for C(76,17,3)"
 references:
   - type: dataset
     title: "La Jolla Coverings Repository"
@@ -63,6 +77,12 @@ references:
         given-names: Vadym
     date-published: "2026-12-22"
     doi: 10.5281/zenodo.25539694
+  - type: software
+    title: "numaro-results (covering-designs-la-jolla/dec2026)"
+    authors:
+      - name: "numaro-tech"
+    repository-code: "https://github.com/numaro-tech/numaro-results"
+    commit: "f520c88b4c44b244c055b07342ffc38be937e795"
   - type: article
     title: "New constructions for covering designs"
     authors:

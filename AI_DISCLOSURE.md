@@ -73,3 +73,39 @@ different sessions by different models and share no code, or with a program of t
 **Originality:** no originality is claimed for the methods. The plane construction in projective space
 and weighted local search are established techniques; see `REPORT.md`. The contribution is the four
 explicit coverings.
+
+## Version 1.1.0
+
+Source: the Claude Code session transcript of 2026-12-23. The author directed every stage, and also:
+
+- approved each computational campaign and its duration;
+- read the Covering Repository values on the live site;
+- submitted the five coverings through WSV and reported the published entries;
+- authorised the reproduction runs and the preparation of this version.
+
+**Claude Opus 5.5** (Anthropic), used through Claude Code:
+
+- **Experiments.** Designed and ran the two phase-2 campaigns. It wrote their scripts, which are not in this
+  package, including:
+  - the tabu repair of weightings;
+  - the point-deletion jobs;
+  - the search-setting variants.
+- **Verification.** Verified every candidate with both checkers.
+- **Novelty audit.** Carried out the audit, including the GitHub code search that found the numaro-tech
+  results. That search reclassified C(67,15,3) ≤ 142 as a tie.
+- **Reproduction.** Wrote `reproduce/reproduce_v1_1.py` and ran it with three engines.
+- **Package.** Wrote the documents, provenance, metadata and Covering Repository files of this version.
+
+**Code reused unchanged from version 1.0.0:**
+
+- the search program and the seed generator, written by Claude Opus 5.6;
+- the two verifiers, written by Claude Opus 5.6 and Claude Opus 5.5.
+
+The search program was modified for the phase-2 experiments: the exact repair was taken out of the main loop,
+and near-coverings are saved. That build found four of the five coverings. The package does not include it,
+because the unchanged v1.0.0 program reproduces all five byte for byte.
+
+**No other AI tool took part in version 1.1.0.**
+
+**Correctness and originality:** the statements of the previous section apply unchanged. Each covering can be
+checked directly, and no new method is claimed.

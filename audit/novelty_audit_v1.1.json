@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-23",
+ "question": "does any public source give a covering at least as good, directly or by C(v,k,3) <= C(v',k',3) (v' >= v, k' <= k) or C(v+1,k+1,3) <= C(v,k,3)?",
+ "coveringrepository_values": {
+  "source": "read on the live site by the author on 2026-12-23 and given to the assistant; the assistant did not read these cells itself",
+  "cells": {
+   "75,17,3": {
+    "upper": 142,
+    "lower": 120
+   },
+   "76,17,3": {
+    "upper": 144,
+    "lower": 126
+   },
+   "58,13,3": {
+    "upper": 146,
+    "lower": 130
+   },
+   "37,11,3": {
+    "upper": 68,
+    "lower": 58
+   },
+   "46,13,3": {
+    "upper": 76,
+    "lower": 64
+   },
+   "49,14,3": {
+    "upper": 74,
+    "lower": 63
+   },
+   "55,15,3": {
+    "upper": 78,
+    "lower": 74
+   },
+   "60,16,3": {
+    "upper": 81,
+    "lower": 75
+   },
+   "65,17,3": {
+    "upper": 84,
+    "lower": 77
+   },
+   "67,15,3": {
+    "upper": 143,
+    "lower": 126
+   },
+   "82,18,3": {
+    "upper": 147,
+    "lower": 128
+   },
+   "83,18,3": {
+    "upper": 148,
+    "lower": 134
+   }
+  }
+ },
+ "sources_outside_coveringrepository": [
+  "La Jolla Covering Repository v1.2.1 (Zenodo 10.5281/zenodo.24119701), frozen March 2026",
+  "copy of coveringrepository.com of 2026-11-16 (quantavane-benchmark cells.jsonl)",
+  "27 GitHub covering-design repositories cloned for v1.0.0, and a GitHub code search on 2026-12-23 for the 13 cells",
+  "V. Korol, Zenodo 10.5281/zenodo.25539694 (2026-12-22), records.csv",
+  {
+   "repository": "https://github.com/numaro-tech/numaro-results",
+   "path": "covering-designs-la-jolla/dec2026",
+   "commit": "f520c88b4c44b244c055b07342ffc38be937e795",
+   "results_json_committed": "2026-12-21",
+   "licence": "none stated; files were read and verified for this audit but are not redistributed here",
+   "files_verified_here": {
+    "C_67_15_3_142.txt": {
+     "sha256": "381df6b6d760b704a6147a8533122f579f63ed148c566bbf6340918d4f4bd49e",
+     "verify.py": "VALID",
+     "check_pairs.py": "COVERING"
+    },
+    "C_82_18_3_145.txt": {
+     "sha256": "ebb6e0f91aeba790faf9dea6b6b2241c9e7f81bc450a017f8a2154709ec9c59b",
+     "verify.py": "VALID",
+     "check_pairs.py": "COVERING"
+    },
+    "C_83_18_3_147.txt": {
+     "sha256": "2e15289ad0ea5f36616e1cebeadc32a51562d0badbd6be83557b350540cd021c",
+     "verify.py": "VALID",
+     "check_pairs.py": "COVERING"
+    }
+   }
+  },
+  "this package, v1.0.0"
+ ],
+ "implied_improvements": "none: no candidate improves another cell through monotonicity or by adding a point, against the local table, Korol or numaro",
+ "rows": [
+  {
+   "parameters": [
+    57,
+    13,
+    3
+   ],
+   "ours": 136,
+   "coveringrepository_upper": 137,
+   "coveringrepository_lower": 119,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 137,
+   "difference_vs_best_public": -1,
+   "difference_vs_coveringrepository": -1,
+   "classification": "novel",
+   "in_package": true,
+   "note": "live 137 was ours (published 2026-12-23); 136 submitted and published the same day",
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111598"
+  },
+  {
+   "parameters": [
+    58,
+    13,
+    3
+   ],
+   "ours": 142,
+   "coveringrepository_upper": 146,
+   "coveringrepository_lower": 130,
+   "best_outside_coveringrepository": 143,
+   "its_source": "Korol, Zenodo 10.5281/zenodo.25539694, 2026-12-22 (records.csv; file not verified here)",
+   "best_public": 143,
+   "difference_vs_best_public": -1,
+   "difference_vs_coveringrepository": -4,
+   "classification": "novel",
+   "in_package": true,
+   "note": null,
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111599"
+  },
+  {
+   "parameters": [
+    65,
+    17,
+    3
+   ],
+   "ours": 83,
+   "coveringrepository_upper": 84,
+   "coveringrepository_lower": 77,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 84,
+   "difference_vs_best_public": -1,
+   "difference_vs_coveringrepository": -1,
+   "classification": "novel",
+   "in_package": true,
+   "note": null,
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111940",
+   "previous_holder": "LJCR, per the Covering Repository history of the cell (reported by the author)"
+  },
+  {
+   "parameters": [
+    67,
+    15,
+    3
+   ],
+   "ours": 142,
+   "coveringrepository_upper": 143,
+   "coveringrepository_lower": 126,
+   "best_outside_coveringrepository": 142,
+   "its_source": "numaro-tech/numaro-results, covering-designs-la-jolla/dec2026, commit f520c88, file dated 2026-12-21; verified here with both checkers",
+   "best_public": 142,
+   "difference_vs_best_public": 0,
+   "difference_vs_coveringrepository": -1,
+   "classification": "tie with off-site result",
+   "in_package": false,
+   "note": null
+  },
+  {
+   "parameters": [
+    75,
+    17,
+    3
+   ],
+   "ours": 141,
+   "coveringrepository_upper": 142,
+   "coveringrepository_lower": 120,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 142,
+   "difference_vs_best_public": -1,
+   "difference_vs_coveringrepository": -1,
+   "classification": "novel",
+   "in_package": true,
+   "note": "live 142 is ours (published 2026-12-23)",
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111950"
+  },
+  {
+   "parameters": [
+    76,
+    17,
+    3
+   ],
+   "ours": 143,
+   "coveringrepository_upper": 144,
+   "coveringrepository_lower": 126,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 144,
+   "difference_vs_best_public": -1,
+   "difference_vs_coveringrepository": -1,
+   "classification": "novel",
+   "in_package": true,
+   "note": null,
+   "covering_repository_entry": "https://coveringrepository.com/history.aspx?id=111951"
+  },
+  {
+   "parameters": [
+    37,
+    11,
+    3
+   ],
+   "ours": 68,
+   "coveringrepository_upper": 68,
+   "coveringrepository_lower": 58,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 68,
+   "difference_vs_best_public": 0,
+   "difference_vs_coveringrepository": 0,
+   "classification": "tie",
+   "in_package": false,
+   "note": null
+  },
+  {
+   "parameters": [
+    46,
+    13,
+    3
+   ],
+   "ours": 76,
+   "coveringrepository_upper": 76,
+   "coveringrepository_lower": 64,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 76,
+   "difference_vs_best_public": 0,
+   "difference_vs_coveringrepository": 0,
+   "classification": "tie",
+   "in_package": false,
+   "note": null
+  },
+  {
+   "parameters": [
+    49,
+    14,
+    3
+   ],
+   "ours": 74,
+   "coveringrepository_upper": 74,
+   "coveringrepository_lower": 63,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 74,
+   "difference_vs_best_public": 0,
+   "difference_vs_coveringrepository": 0,
+   "classification": "tie",
+   "in_package": false,
+   "note": null
+  },
+  {
+   "parameters": [
+    55,
+    15,
+    3
+   ],
+   "ours": 78,
+   "coveringrepository_upper": 78,
+   "coveringrepository_lower": 74,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 78,
+   "difference_vs_best_public": 0,
+   "difference_vs_coveringrepository": 0,
+   "classification": "tie",
+   "in_package": false,
+   "note": null
+  },
+  {
+   "parameters": [
+    60,
+    16,
+    3
+   ],
+   "ours": 81,
+   "coveringrepository_upper": 81,
+   "coveringrepository_lower": 75,
+   "best_outside_coveringrepository": null,
+   "its_source": null,
+   "best_public": 81,
+   "difference_vs_best_public": 0,
+   "difference_vs_coveringrepository": 0,
+   "classification": "tie",
+   "in_package": false,
+   "note": null
+  },
+  {
+   "parameters": [
+    82,
+    18,
+    3
+   ],
+   "ours": 147,
+   "coveringrepository_upper": 147,
+   "coveringrepository_lower": 128,
+   "best_outside_coveringrepository": 145,
+   "its_source": "numaro-tech/numaro-results (as above); verified here with both checkers",
+   "best_public": 145,
+   "difference_vs_best_public": 2,
+   "difference_vs_coveringrepository": 0,
+   "classification": "worse",
+   "in_package": false,
+   "note": null
+  },
+  {
+   "parameters": [
+    83,
+    18,
+    3
+   ],
+   "ours": 149,
+   "coveringrepository_upper": 148,
+   "coveringrepository_lower": 134,
+   "best_outside_coveringrepository": 147,
+   "its_source": "numaro-tech/numaro-results (as above); verified here with both checkers",
+   "best_public": 147,
+   "difference_vs_best_public": 2,
+   "difference_vs_coveringrepository": 1,
+   "classification": "worse",
+   "in_package": false,
+   "note": null
+  }
+ ],
+ "live_recheck_before_submission": {
+  "date": "2026-12-23",
+  "read_by": "the author, on the live Covering Repository; given to the assistant, which did not read the site itself",
+  "cells": {
+   "57,13,3": {
+    "upper": 137,
+    "lower": 119
+   },
+   "58,13,3": {
+    "upper": 146,
+    "lower": 130
+   },
+   "65,17,3": {
+    "upper": 84,
+    "lower": 77
+   },
+   "75,17,3": {
+    "upper": 142,
+    "lower": 120
+   },
+   "76,17,3": {
+    "upper": 144,
+    "lower": 126
+   },
+   "64,16,3": {
+    "upper": 84,
+    "lower": 84
+   }
+  },
+  "result": "the five cells are unchanged since the first live check; C(64,16,3) = 84 exactly (upper = lower), so C(65,17,3) <= C(64,16,3) gives only 84 and does not cancel C(65,17,3) <= 83",
+  "not_re_read": [
+   "59,13,3",
+   "57,12,3",
+   "56,12,3",
+   "66,17,3",
+   "74,16,3",
+   "77,17,3",
+   "75,16,3"
+  ]
+ },
+ "submission_outcome": {
+  "date": "2026-12-23",
+  "reported_by": "the author; the assistant did not read the site",
+  "result": "all five accepted by WSV and published under the name Luiz Bizzio with Record = Yes and Free for all = Yes",
+  "entries": {
+   "57,13,3": "https://coveringrepository.com/history.aspx?id=111598",
+   "58,13,3": "https://coveringrepository.com/history.aspx?id=111599",
+   "65,17,3": "https://coveringrepository.com/history.aspx?id=111940",
+   "75,17,3": "https://coveringrepository.com/history.aspx?id=111950",
+   "76,17,3": "https://coveringrepository.com/history.aspx?id=111951"
+  },
+  "author_totals": "9 entries: 7 current records, 2 historical improvements (C(57,13,3)=137 and C(75,17,3)=142)"
+ }
+}
