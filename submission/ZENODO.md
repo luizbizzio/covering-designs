@@ -1,4 +1,8 @@
-# Zenodo archive and DOI (prepared, not done)
+# Zenodo archive and DOI
+
+**Status:** archived on 2026-12-23 through the GitHub integration. Version 1.0.0 has DOI
+10.5281/zenodo.25555550; the concept DOI for all versions is 10.5281/zenodo.25555549. The steps below
+are kept as a record and as a template.
 
 **Recommended route: the GitHub integration.**
 

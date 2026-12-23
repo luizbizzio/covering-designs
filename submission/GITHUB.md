@@ -1,4 +1,7 @@
-# GitHub release v1.0.0 (prepared, not published)
+# GitHub release v1.0.0
+
+**Status:** published on 2026-12-23 at commit 90960f3 (tag `v1.0.0`). The steps below are kept as a
+record and as a template for later versions.
 
 The repository https://github.com/luizbizzio/covering-designs holds the package as a single initial
 commit. To publish the release, run from the repository root:

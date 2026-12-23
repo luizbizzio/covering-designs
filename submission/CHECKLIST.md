@@ -8,6 +8,6 @@
 | Final live check of the four cells (`audit/live_check_2026-12-23.json`) | done 2026-12-23 |
 | Covering Repository: four entries published (`covering_repository/SUBMISSION.md`) | done 2026-12-23 |
 | GitHub: initial commit pushed to https://github.com/luizbizzio/covering-designs | done 2026-12-23 |
-| GitHub release `v1.0.0` (`GITHUB.md`) | **waiting for the author's approval** |
-| Zenodo archive and DOI (`ZENODO.md`) | **waiting for the author's approval** |
-| After the DOI exists: add it to `README.md` and `CITATION.cff`, in version 1.0.1 | pending |
+| GitHub release `v1.0.0` (`GITHUB.md`) | done 2026-12-23 |
+| Zenodo archive, DOI 10.5281/zenodo.25555550 (concept DOI 10.5281/zenodo.25555549) | done 2026-12-23; archive checked identical to tag v1.0.0 |
+| DOI added to `README.md` and `CITATION.cff` on `main`, after the release | done 2026-12-23 (not part of the v1.0.0 archive) |

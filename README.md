@@ -1,5 +1,7 @@
 # Covering Designs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25555550.svg)](https://doi.org/10.5281/zenodo.25555550)
+
 **Luiz Bizzio**, Independent Researcher, ORCID [0009-0007-3653-0926](https://orcid.org/0009-0007-3653-0926)
 Version 1.0.0, 2026-12-23
 
@@ -70,6 +72,11 @@ published files byte for byte.
 - **Provenance:** seeds, commands, timings, hardware and hashes are in
   [`PROVENANCE.json`](PROVENANCE.json).
 
+## Contributing
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). Contributors follow the
+[Code of Conduct](CODE_OF_CONDUCT.md). To report a software vulnerability, see [`SECURITY.md`](SECURITY.md).
+
 ## Repository layout
 
 | Path | Content |
@@ -94,8 +101,11 @@ provenance.
 Use [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository":
 
 > Bizzio, L. (2026). *Four improved upper bounds for triple covering numbers: C(56,13,3) ≤ 133,
-> C(57,13,3) ≤ 137, C(69,15,3) ≤ 146, C(75,17,3) ≤ 142* (Version 1.0.0) [Data set].
-> https://github.com/luizbizzio/covering-designs
+> C(57,13,3) ≤ 137, C(69,15,3) ≤ 146, C(75,17,3) ≤ 142* (Version 1.0.0) [Data set]. Zenodo.
+> https://doi.org/10.5281/zenodo.25555550
+
+- **Version 1.0.0:** DOI [10.5281/zenodo.25555550](https://doi.org/10.5281/zenodo.25555550).
+- **All versions:** concept DOI [10.5281/zenodo.25555549](https://doi.org/10.5281/zenodo.25555549).
 
 ## Licence
 
