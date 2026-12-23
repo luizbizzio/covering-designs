@@ -5,13 +5,13 @@
 | Five coverings verified with both checkers, plain and repository formats | done 2026-12-23 |
 | Byte-exact, step-limited reproduction (`reproduce/reproduce_v1_1.py`) with three engines | done 2026-12-23 |
 | Novelty audit with the author's live values (`NOVELTY_AUDIT.md`, `audit/novelty_audit_v1.1.json`) | done 2026-12-23 |
-| Review and approval by the author of the documents, AI disclosure and metadata | summary presented 2026-12-23; awaiting approval |
+| Review and approval by the author of the documents, AI disclosure and metadata | approved 2026-12-23 |
 | Re-check of the five cells and C(64,16,3) on the live site, by the author (`NOVELTY_AUDIT.md`) | done 2026-12-23, the day of submission |
 | Covering Repository: five files submitted through WSV by the author (`covering_repository/SUBMISSION.md`) | done 2026-12-23; all five published, Record = Yes, free for all |
-| Copy the package into the git repository, commit and push to `main` | pending, needs approval |
-| GitHub release `v1.1.0`; Zenodo archives it under the concept DOI 10.5281/zenodo.25555549 | pending, needs approval |
+| Copy the package into the git repository, commit and push to `main` | done 2026-12-23, commit 1ae709f |
+| GitHub release `v1.1.0`; Zenodo archives it under the concept DOI 10.5281/zenodo.25555549 | done 2026-12-23; DOI 10.5281/zenodo.25577454 |
 | Covering Repository entries in `README.md`, `CITATION.cff`, `.zenodo.json`, `PROVENANCE.json` and the audit | done 2026-12-23 |
-| Add the v1.1.0 DOI to `README.md` and `CITATION.cff` on `main` | after the release (not part of the v1.1.0 archive) |
+| Add the v1.1.0 DOI to `README.md`, `CITATION.cff` and `PROVENANCE.json` on `main` | done 2026-12-23 (not part of the v1.1.0 archive) |
 
 The v1.0.0 tag, release and Zenodo record are not modified.
 

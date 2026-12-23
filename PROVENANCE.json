@@ -631,5 +631,20 @@
   "free_for_all": "all 9",
   "co_authors": "none listed",
   "note": "history.aspx ids are per cell: id=111598 and id=111950 hold both the v1.0.0 and the v1.1.0 entries of their cells"
+ },
+ "release": {
+  "version": "1.1.0",
+  "doi": "10.5281/zenodo.25577454",
+  "concept_doi": "10.5281/zenodo.25555549",
+  "git_tag": "v1.1.0",
+  "commit": "1ae709f36255cd78b628e0472a94834268e325f5",
+  "github_release": "https://github.com/luizbizzio/covering-designs/releases/tag/v1.1.0",
+  "zenodo_record": "https://zenodo.org/records/25577454",
+  "zenodo_file": {
+   "name": "luizbizzio/covering-designs-v1.1.0.zip",
+   "size": 164236,
+   "md5": "60bb7cff476ffa06f73b6f1146b7e6f5"
+  },
+  "note": "added on main after the release; not part of the v1.1.0 archive"
  }
 }

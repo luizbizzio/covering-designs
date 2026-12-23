@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25555549.svg)](https://doi.org/10.5281/zenodo.25555549)
 
 **Luiz Bizzio**, Independent Researcher, ORCID [0009-0007-3653-0926](https://orcid.org/0009-0007-3653-0926)
-Version 1.1.0, 2026-12-23
+Version 1.1.0, 2026-12-23, DOI [10.5281/zenodo.25577454](https://doi.org/10.5281/zenodo.25577454)
 
 This repository holds explicit covering designs, with verification and reproduction material. A
 (v,k,t) covering design is a family of k-element subsets (blocks) of a v-set such that every
@@ -141,13 +141,19 @@ provenance.
 
 ## Citation
 
-Use [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". Version 1.0.0 is cited as:
+Use [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". Version 1.1.0 is cited as:
+
+> Bizzio, L. (2026). *Improved upper bounds for triple covering numbers, version 1.1.0: C(57,13,3) ≤ 136,
+> C(58,13,3) ≤ 142, C(65,17,3) ≤ 83, C(75,17,3) ≤ 141, C(76,17,3) ≤ 143, with C(56,13,3) ≤ 133 and
+> C(69,15,3) ≤ 146* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25577454
+
+Version 1.0.0 is cited as:
 
 > Bizzio, L. (2026). *Four improved upper bounds for triple covering numbers: C(56,13,3) ≤ 133,
 > C(57,13,3) ≤ 137, C(69,15,3) ≤ 146, C(75,17,3) ≤ 142* (Version 1.0.0) [Data set]. Zenodo.
 > https://doi.org/10.5281/zenodo.25555550
 
-- **Version 1.1.0:** receives its own DOI from Zenodo on release, under the concept DOI below.
+- **Version 1.1.0:** DOI [10.5281/zenodo.25577454](https://doi.org/10.5281/zenodo.25577454).
 - **Version 1.0.0:** DOI [10.5281/zenodo.25555550](https://doi.org/10.5281/zenodo.25555550).
 - **All versions:** concept DOI [10.5281/zenodo.25555549](https://doi.org/10.5281/zenodo.25555549).
 
