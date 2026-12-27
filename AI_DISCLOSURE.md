@@ -71,7 +71,7 @@ of blocks. Anyone can check it exhaustively with the two included programs, whic
 different sessions by different models and share no code, or with a program of their own.
 
 **Originality:** no originality is claimed for the methods. The plane construction in projective space
-and weighted local search are established techniques; see `REPORT.md`. The contribution is the four
+and weighted local search are established techniques; see `docs/v1.0.0/REPORT.md`. The contribution is the four
 explicit coverings.
 
 ## Version 1.1.0
@@ -109,3 +109,41 @@ because the unchanged v1.0.0 program reproduces all five byte for byte.
 
 **Correctness and originality:** the statements of the previous section apply unchanged. Each covering can be
 checked directly, and no new method is claimed.
+
+## Version 1.2.0
+
+**The author, Luiz Bizzio:**
+
+- chose the parameter sets, approved the lists of searches and started the runs;
+- read the values of the Covering Repository on the site;
+- submitted all fifteen coverings to the Covering Repository between 2026-12-23 and 2026-12-27, and read there on 2026-12-27 that they are listed as records;
+- decided that the search program stays private;
+- decides on this release and is responsible for it.
+
+**AI systems, by role.** Model names come from the session records of the tool, or from the project records named here as "recorded".
+
+| Role | System |
+|---|---|
+| CovSearch 0.1.0, the program that found the coverings: first engine and later versions | Claude Opus 5.6 and Claude Opus 5.5 (Anthropic), as recorded. The records do not separate every part |
+| CovSearch 0.1.0: changes from the imported engine to version 0.1.0, tests, search queue | Claude Opus 5.6 |
+| Generator of the weightings with a fixed number of points of weight 2 | Claude Opus 5.5, as recorded |
+| Choice and preparation of the starting coverings and of the searches, for the author's approval | Claude Opus 5.6, with the AI reviewer of the project, Claude Opus 5.6 in a separate session, as reported by the author |
+| Construction by hand and proof of C(86,22,3) ≤ 84 | Claude Opus 5.5, as recorded. Another AI system, recorded as Codex, checked the proof and built the blocks again |
+| (45,13), (50,14), (60,16), (65,15), (71,16) and (77,17): choice of the parameters by counting, tests of the generator, construction from planes, preparation of searches | Claude Opus 5.6. A second AI reviewer checked the coverings with a separate count and both verifiers |
+| The program that runs the searches one after another, and the searches that found C(65,15,3) ≤ 132 and C(75,17,3) ≤ 137; the starts for (75,17) from the (77,17) weighting | Claude Opus 5.6. The AI reviewer checked both coverings with a separate count and both verifiers |
+| Longer run of the unchanged generator, which gave the starts of C(71,16,3) ≤ 137 and C(96,21,3) ≤ 143 | Claude Opus 5.5 prepared and started it, as recorded; Claude Opus 5.6 read the results |
+| Preparation of the searches that found C(71,16,3) ≤ 137 and C(96,21,3) ≤ 143 | Claude Opus 5.6. The author started them. The AI reviewer checked both coverings, and the one for (95,21), with a separate count and both verifiers |
+| Deletion of one point for C(95,21,3) ≤ 143 | Proposed by Claude Opus 5.6, with a list of neighbouring parameters. The AI reviewer, Claude Opus 5.6 in a separate session, wrote the file, as reported by the author |
+| C(65,17,3) ≤ 82: speed test of an earlier build of the program, in which it was found | Claude Opus 5.6, as recorded in the report of that stage |
+| Technical review of the program | Astra 6.3, as reported by the author, and the AI reviewer of the project, Claude Opus 5.6 |
+| Comparison with other public sources, verification runs, drafts of the documents of this version | Claude Opus 5.6 |
+| Additions of 2026-12-27 to the documents: C(65,15,3) ≤ 132, C(75,17,3) ≤ 137, the times of their searches, the dates of the entries and the names of the reviewers | Claude Opus 5.5, from 01:19 UTC on, as recorded in the session records of the tool |
+| Last comparison with public sources, new layout of the repository with its short README and `docs/HISTORY.md`, addition of the coverings for (71,16), (95,21) and (96,21), shorter report, removal of `reproduce/`, `submission/`, the audit data and the licence review by the author's decision, checks of the package | Claude Opus 5.6 |
+
+**The folders `reproduce/`, `audit/` and the submission material,** named in the sections above, are not in version 1.2.0. They are in the [tag v1.1.0](https://github.com/luizbizzio/covering-designs/tree/v1.1.0).
+
+**The weighted local search follows ideas of wls2 by W. van Staden.** That is the work of a person, not of an AI system of this project. See `docs/v1.2.0/REPORT.md`.
+
+**No human review.** The reviews above were made by AI systems. They are not peer review.
+
+**Correctness** does not rest on any of these systems. Each covering can be checked with the two programs in `verification/`, or with a program of your own.

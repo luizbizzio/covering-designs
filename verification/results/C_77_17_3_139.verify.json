@@ -1,0 +1,27 @@
+{
+ "v": 77,
+ "k": 17,
+ "t": 3,
+ "blocks": 139,
+ "valid": true,
+ "required_subsets": 73150,
+ "covered_subsets": 73150,
+ "uncovered": 0,
+ "first_uncovered": null,
+ "incidences": 94520,
+ "multiplicity_histogram": {
+  "1": 63393,
+  "2": 6651,
+  "3": 350,
+  "4": 25,
+  "5": 1,
+  "6": 2461,
+  "7": 250,
+  "8": 17,
+  "9": 2
+ },
+ "min_degree": 29,
+ "max_degree": 33,
+ "sha256_canonical": "d9dfee22c15abc3bf5637b995f0e946032e9f83f59cde4c67d121213dd068267",
+ "sha256_file": "d9dfee22c15abc3bf5637b995f0e946032e9f83f59cde4c67d121213dd068267"
+}

@@ -5,11 +5,11 @@
 A security issue is a vulnerability in the software in this repository that could harm someone who
 runs it. Examples:
 
-- a crafted input file that makes `verification/verify.py`, `verification/check_pairs.py`,
-  `audit/novelty_audit.py` or the C++ search program in `reproduce/src/` execute code, write
-  outside its working folder, or exhaust memory in an unexpected way;
-- a flaw in the reproduction scripts (`reproduce/reproduce.ps1`, `reproduce/reproduce.sh`) that
-  could run unintended commands.
+- a crafted input file that makes `verification/verify.py` or `verification/check_pairs.py` execute code,
+  write outside its working folder, or exhaust memory in an unexpected way.
+
+The other programs of versions 1.0.0 and 1.1.0, in `reproduce/`, `audit/` and `submission/`, are only in the
+[tag v1.1.0](https://github.com/luizbizzio/covering-designs/tree/v1.1.0) and on Zenodo.
 
 A **mathematical error** is not a security issue. Examples:
 
@@ -44,5 +44,5 @@ ask otherwise.
 
 | Version | Supported |
 |---|---|
-| latest release (currently 1.0.0) | yes |
+| latest release | yes |
 | older releases | archived on Zenodo; no fixes, upgrade instead |

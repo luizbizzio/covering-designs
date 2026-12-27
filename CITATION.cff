@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use these coverings, please cite them as below."
-title: "Improved upper bounds for triple covering numbers, version 1.1.0: C(57,13,3) <= 136, C(58,13,3) <= 142, C(65,17,3) <= 83, C(75,17,3) <= 141, C(76,17,3) <= 143, with C(56,13,3) <= 133 and C(69,15,3) <= 146"
+title: "Improved upper bounds for triple covering numbers, version 1.2.0: C(38,11,3) <= 71, C(41,12,3) <= 71, C(45,13,3) <= 72, C(48,14,3) <= 71, C(50,14,3) <= 75, C(60,16,3) <= 80, C(65,15,3) <= 132, C(65,17,3) <= 82, C(71,16,3) <= 137, C(75,17,3) <= 137, C(77,17,3) <= 139, C(84,19,3) <= 140, C(86,22,3) <= 84, C(95,21,3) <= 143, C(96,21,3) <= 143, with the coverings of versions 1.0.0 and 1.1.0"
 type: dataset
-version: 1.1.0
-date-released: "2026-12-23"
-doi: 10.5281/zenodo.25577454
+version: 1.2.0
+date-released: "2026-12-27"
+doi: 10.5281/zenodo.25555549  # concept DOI (all versions)
 repository-code: "https://github.com/luizbizzio/covering-designs"
 url: "https://github.com/luizbizzio/covering-designs"
 authors:
@@ -23,17 +23,7 @@ keywords:
   - PG(3,5)
   - local search
 abstract: >-
-  Version 1.1.0 adds explicit (v,k,3) covering designs with 136, 142, 83, 141 and 143 blocks for
-  (v,k) = (57,13), (58,13), (65,17), (75,17) and (76,17), each one block below the best publicly known
-  upper bound found on 2026-12-23; two of them improve bounds of version 1.0.0. They come from weighted
-  PG(3,5) and PG(3,4) plane seeds and from point deletion, followed by weighted local search, and are
-  reproduced byte for byte by a step-limited script. Version 1.0.0 gave explicit coverings with 133, 137,
-  146 and 142 blocks for (v,k) = (56,13), (57,13), (69,15) and (75,17), improving the best publicly known
-  upper bounds as of 2026-12-23. Built from
-  planes of PG(3,5) with point weights in {0,1,2}, then shortened by weighted local search. Includes
-  two independent exact verifiers, source code with a byte-exact reproduction script, provenance and a
-  novelty audit. The bounds are not claimed to be optimal. Software and computations were prepared
-  under the direction of the author, with AI assistance from Astra 6.3 (initial investigation and specification), Claude Opus 5.6 and Claude Opus 5.5 (Anthropic, through Claude Code; software, computations, audit and documents) and GPT-6.2 Sol (OpenAI, through ChatGPT; independent verification); see AI_DISCLOSURE.md.
+  A (v,k,t) covering design is a family of k-element blocks of a v-set such that every t-subset lies in some block; C(v,k,t) is the least number of blocks. Version 1.2.0 adds explicit (v,k,3) coverings with 71, 71, 72, 71, 75, 80, 132, 82, 137, 137, 139, 140, 84, 143 and 143 blocks for (v,k) = (38,11), (41,12), (45,13), (48,14), (50,14), (60,16), (65,15), (65,17), (71,16), (75,17), (77,17), (84,19), (86,22), (95,21) and (96,21). They are one, one, one, one, one, one, five, two, five, one, one, two, one, two and two blocks below the best upper bounds of other authors found in public sources on 2026-12-26 and 2026-12-27. The covering for (95,21) follows from the one for (96,21) by deleting one point. The covering for (86,22) is a construction by hand with a short proof. Those for (45,13), (50,14) and (77,17) come from planes alone with many points of weight 2, an idea of V. Korol. The one for (60,16) comes from such planes by a search of less than a second, the one for (71,16) by a search of about one minute, and the one for (65,15) by a search of about three minutes. The one for (75,17) comes from the planes of the (77,17) weighting with two points less, by a search of about six seconds, and the one for (96,21) from its own planes by a search of about five seconds. The others come from planes of PG(3,4) and PG(3,5) with point weights in {0,1,2}, then weighted local search that follows ideas of wls2 by W. van Staden. The nine coverings of versions 1.0.0 and 1.1.0 are kept unchanged. Of these, only C(56,13,3) <= 133 and C(69,15,3) <= 146 were still the best known on 2026-12-27; the status of each older bound is given in the package. These are upper bounds only, and none is claimed to be optimal. No new algorithm is claimed. Included are the coverings, two independent exact verifiers, and the sources of the comparison. The program that found the coverings by search is not included: it stays private, by decision of the author. So the searches of version 1.2.0 cannot be repeated from the package. The programs that repeat versions 1.0.0 and 1.1.0 are in those versions, not in this one. The author directed the work and is responsible for it. AI tools took part, see AI_DISCLOSURE.md: Claude Opus 5.6 and Claude Opus 5.5 (Anthropic) and Astra 6.3 for version 1.2.0, and for the earlier versions also GPT-6.2 Sol (OpenAI). The AI reviewer of version 1.2.0 was Claude Opus 5.6. There was no human review.
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25577454
@@ -66,20 +56,34 @@ identifiers:
     value: "https://coveringrepository.com/history.aspx?id=111951"
     description: "Covering Repository entry for C(76,17,3)"
 references:
-  - type: dataset
+  - type: data
     title: "La Jolla Coverings Repository"
     authors:
       - family-names: Gordon
         given-names: Daniel M.
     version: 1.2.1
     doi: 10.5281/zenodo.24119701
-  - type: dataset
+  - type: data
     title: "New upper bounds for covering designs C(v,k,t) with t <= 8, and exact values for small cases"
     authors:
       - family-names: Korol
         given-names: Vadym
     date-published: "2026-12-22"
     doi: 10.5281/zenodo.25539694
+  - type: data
+    title: "New upper bounds for covering designs C(v,k,t) with t <= 8, and exact values for small cases, version 2.0"
+    authors:
+      - family-names: Korol
+        given-names: Vadym
+    date-published: "2026-12-26"
+    doi: 10.5281/zenodo.25654452
+  - type: software
+    title: "covering-design-records (wls2)"
+    authors:
+      - family-names: "van Staden"
+        given-names: Wynand
+    repository-code: "https://github.com/WynandVStaden/covering-design-records"
+    license: MIT
   - type: software
     title: "numaro-results (covering-designs-la-jolla/dec2026)"
     authors:

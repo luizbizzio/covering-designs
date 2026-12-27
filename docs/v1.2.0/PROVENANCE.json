@@ -1,0 +1,468 @@
+{
+ "package": "covering-designs v1.2.0",
+ "note": "Adds to docs/v1.1.0/PROVENANCE.json, which stays unchanged",
+ "submitted_files": "The same coverings in the format of the Covering Repository, as the author submitted them. They are not in this package",
+ "coverings": [
+  {
+   "parameters": [
+    38,
+    11,
+    3
+   ],
+   "blocks": 71,
+   "previous_best": 72,
+   "previous_best_source": "numaro-tech/numaro-results and l4rp7/formal-conjectures-proofs, GitHub",
+   "covering_file": "coverings/C_38_11_3_71.txt",
+   "covering_sha256": "b2146cf8eb383ad171deda2222a58e4d0d87bab9132b9347e4f3cac1b895fcbf",
+   "submitted_file_name": "38,11,03,03=71.txt",
+   "submitted_file_sha256": "cc1a97151cfa76c62776ff3141cee8de3465cec69a9c5ff8cf2c5ae9aa1d22d6",
+   "seed_file": "seeds/v1.2/38_11_m0_02.txt",
+   "seed_sha256": "7f73223451f364570f069cb063f841fc556d81fa7717ee5e01da9e699dc138d0",
+   "seed_blocks": 85,
+   "seed_space": "PG(3,4)",
+   "seed_points_of_weight_2": 0,
+   "seed_text_of_the_generator": "n5-round1-4-38-11-g1-0-1",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio c8,u1 --race 1 --seed 50 --checkpoint 10 --report 60",
+   "found_utc": "2026-12-26T13:39:04Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-26, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    41,
+    12,
+    3
+   ],
+   "blocks": 71,
+   "previous_best": 72,
+   "previous_best_source": "H. Farahani, covering-designs 1.5.1",
+   "covering_file": "coverings/C_41_12_3_71.txt",
+   "covering_sha256": "521679272ff98ca94435b4664d51472e84e37649a104469e0832052e6aff1bff",
+   "submitted_file_name": "41,12,03,03=71.txt",
+   "submitted_file_sha256": "076a545bae63ba2704dfdafc3f69f3e8a2c662f7436af640bcad59bdc9c0ee2b",
+   "seed_file": "seeds/v1.2/41_12_m4_02.txt",
+   "seed_sha256": "53ea6428fee672a791e344e38cfbbb088b9a672d185cc8c913528e148823bc86",
+   "seed_blocks": 85,
+   "seed_space": "PG(3,4)",
+   "seed_points_of_weight_2": 4,
+   "seed_text_of_the_generator": "n5-round1-4-41-12-g1-4-1",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio c8,u1 --race 1 --seed 41 --checkpoint 10 --report 60",
+   "found_utc": "2026-12-26T13:35:23Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-26, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    45,
+    13,
+    3
+   ],
+   "blocks": 72,
+   "previous_best": 73,
+   "previous_best_source": "La Jolla data 1.2.1; the same on the Covering Repository",
+   "covering_file": "coverings/C_45_13_3_72.txt",
+   "covering_sha256": "2067fa6a4342c3f86eaced24d9b4adcc8b28c51a817eec4ed87213f073bbf761",
+   "submitted_file_name": "45,13,03,03=72.txt",
+   "submitted_file_sha256": "c97c3afaafbbb5871e987dfe077e6258262f13237115a74dfc99750760aa5327",
+   "construction": "planes of a weighted projective space, light planes joined in pairs, see docs/v1.2.0/REPORT.md; no search",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "space": "PG(3,4)",
+   "points_of_weight_2": 13,
+   "weights": "1010100220000011200202101101220000000010010021000001001001000001020100002000020021210",
+   "order_of_the_points": "vectors of length 4 whose first coordinate that is not 0 is 1, in lexicographic order; for GF(4) the elements are 0, 1, w, w+1 written as 0, 1, 2, 3",
+   "seed_text_of_the_generator": "new-targets-3-4-45-13-g1-13-1",
+   "found_utc": "2026-12-26",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    48,
+    14,
+    3
+   ],
+   "blocks": 71,
+   "previous_best": 72,
+   "previous_best_source": "F. Atzeni, 2025, La Jolla data 1.2.1",
+   "covering_file": "coverings/C_48_14_3_71.txt",
+   "covering_sha256": "4d3e34aeb9f580e4961cdd0fe5ffeca4bd420291132e913d054fcb8197357760",
+   "submitted_file_name": "48,14,03,03=71.txt",
+   "submitted_file_sha256": "93a28012d60458599efe2f4213abdd0219ec86ba367c530a0c00374bac5c1bc9",
+   "seed_file": "seeds/v1.2/48_14_m4_03.txt",
+   "seed_sha256": "1f943d7a8fd64e9c7eb7724aa30398150554bbc143e211a9d5e5a4fbe80a1844",
+   "seed_blocks": 85,
+   "seed_space": "PG(3,4)",
+   "seed_points_of_weight_2": 4,
+   "seed_text_of_the_generator": "n5-round1-4-48-14-g1-4-2",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio c8,u1 --race 1 --seed 103 --checkpoint 10 --report 60",
+   "found_utc": "2026-12-26T15:32:58Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-26, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    50,
+    14,
+    3
+   ],
+   "blocks": 75,
+   "previous_best": 76,
+   "previous_best_source": "Covering Repository, read by the author on 2026-12-27",
+   "covering_file": "coverings/C_50_14_3_75.txt",
+   "covering_sha256": "68cff62688230f5a08b645254b6bfac0a54dd73c2a0d3fbc9ca6c7a1848b246d",
+   "submitted_file_name": "50,14,03,03=75.txt",
+   "submitted_file_sha256": "7970999bbadd6b57af1ab9ed18f9d62b2203474618a8dbe06cfea3171aa6272c",
+   "construction": "planes of a weighted projective space, light planes joined in pairs, see docs/v1.2.0/REPORT.md; no search",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "space": "PG(3,4)",
+   "points_of_weight_2": 12,
+   "weights": "0000001021000100221001010100010000101212021011010012002011102011001220100000210010010",
+   "order_of_the_points": "vectors of length 4 whose first coordinate that is not 0 is 1, in lexicographic order; for GF(4) the elements are 0, 1, w, w+1 written as 0, 1, 2, 3",
+   "seed_text_of_the_generator": "new-targets-2-4-50-14-g1-12-0",
+   "found_utc": "2026-12-26",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    60,
+    16,
+    3
+   ],
+   "blocks": 80,
+   "previous_best": 81,
+   "previous_best_source": "Covering Repository, read by the author on 2026-12-27",
+   "covering_file": "coverings/C_60_16_3_80.txt",
+   "covering_sha256": "491b367b1b99cf8f050f3b6f080e93180d57c3ec2e7cdf616c8d0b059e2606f9",
+   "submitted_file_name": "60,16,03,03=80.txt",
+   "submitted_file_sha256": "1178d062ade9c26af5be3ca87223cd3f8ecd72b2e77872cfc64f1fa15b2d0fd2",
+   "seed_file": "seeds/v1.2/60_16_m8_81_01.txt",
+   "seed_sha256": "9439e49b105974b02d4f3978d2f6e34abd786f2fdeaa615ecd314b848518c9d0",
+   "seed_blocks": 85,
+   "seed_space": "PG(3,4)",
+   "seed_points_of_weight_2": 8,
+   "seed_text_of_the_generator": "new-targets-2-4-60-16-g1-8-47",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio u1 --race 1 --seed 6004 --checkpoint 10 --report 60",
+   "found_utc": "2026-12-26T23:16:54Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    65,
+    15,
+    3
+   ],
+   "blocks": 132,
+   "previous_best": 137,
+   "previous_best_source": "V. Korol, version 2.0 of their data; 138, numaro-tech (GitHub)",
+   "covering_file": "coverings/C_65_15_3_132.txt",
+   "covering_sha256": "1e033c22e20b2bb85250060031986aba1847ed3fd5029f0c8d4ff90c972ae4c2",
+   "submitted_file_name": "65,15,03,03=132.txt",
+   "submitted_file_sha256": "2752525a97e6ef239ec122700f7faeb016658092a27ca70136d5711967cffb68",
+   "seed_file": "seeds/v1.2/65_15_m20_136_21.txt",
+   "seed_sha256": "9b398b6056de7609130b0729ae575fb2f09737faaf77330d1bbff9b4e7e7da9f",
+   "seed_blocks": 156,
+   "seed_space": "PG(3,5)",
+   "seed_points_of_weight_2": 20,
+   "seed_text_of_the_generator": "new-targets-3-5-65-15-g1-20-21",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio u1 --race 1 --seed 50000001 --checkpoint 10 --report 60 --seconds 300",
+   "time_to_covering": "about 182 seconds, by the times of the files",
+   "found_utc": "2026-12-27T00:45:19Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    65,
+    17,
+    3
+   ],
+   "blocks": 82,
+   "previous_best": 83,
+   "previous_best_source": "L. Bizzio, version 1.1.0",
+   "previous_best_note": "84 is the best value of other authors, La Jolla data 1.2.1",
+   "covering_file": "coverings/C_65_17_3_82.txt",
+   "covering_sha256": "adb08b802d000c0e5030b88ffd140159c6acf0f11ab6edeb28f64409e72283a9",
+   "submitted_file_name": "65,17,03,03=82.txt",
+   "submitted_file_sha256": "0d0cb4fd0ac3837f66669bfbaf8d37f2e3bb2df55a1562022a7d48c84761e4e3",
+   "seed_file": "seeds/v1.1/seed_65_17.txt",
+   "seed_sha256": "a9b35cb2058839d9add207186ee0b228fa161a8cca544b55e6a9b5bd3a59f92c",
+   "seed_blocks": 85,
+   "seed_space": "PG(3,4)",
+   "search_program": "an earlier build of the author's program, not published",
+   "search_arguments": "--max-steps 1500000 --seed 1 --threads 12 --race 0 --wcap 1048576 --local-min 0",
+   "found_utc": "2026-12-23T19:15:08Z",
+   "repeatable": "yes with three builds of that program, --target 82 --max-steps 521993; not tested with the source of version 1.1.0, reproduce/src in the tag v1.1.0",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-23, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    71,
+    16,
+    3
+   ],
+   "blocks": 137,
+   "previous_best": 142,
+   "previous_best_source": "V. Korol, versions 1.0 and 2.0 of their data",
+   "covering_file": "coverings/C_71_16_3_137.txt",
+   "covering_sha256": "0d40e8960e7b206f4b85a7e4e11ce8dbadbfce25803af8133be273738a9349e9",
+   "submitted_file_name": "71,16,03,03=137.txt",
+   "submitted_file_sha256": "a6f5fe4d438e674d57ae543ab3d38fc61852197cd35a216ed06915fd44961bc3",
+   "seed_file": "seeds/v1.2/71_16_m16_139_G_394.txt",
+   "seed_sha256": "ae30c8dbf7683195342b30110e3cf88395d238b729c93514a623863685b9d7fa",
+   "seed_blocks": 156,
+   "seed_space": "PG(3,5)",
+   "seed_points_of_weight_2": 16,
+   "seed_text_of_the_generator": "local-old-5-71-16-g1-16-394",
+   "seed_blocks_from_planes_alone": 139,
+   "seed_weights": "000001000000100002001000100000010000000001000002002021010002200121000101020200100101010212000010010000201200010021100000012010000100101001101001110010111012",
+   "order_of_the_points": "vectors of length 4 whose first coordinate that is not 0 is 1, in lexicographic order; for GF(4) the elements are 0, 1, w, w+1 written as 0, 1, 2, 3",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio u1 --race 1 --seed 420000001 --checkpoint 10 --report 60 --seconds 300",
+   "time_to_covering": "about 57 seconds, by the times of the files",
+   "found_utc": "2026-12-27T04:38:11Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    75,
+    17,
+    3
+   ],
+   "blocks": 137,
+   "previous_best": 138,
+   "previous_best_source": "V. Korol, version 2.0 of their data",
+   "covering_file": "coverings/C_75_17_3_137.txt",
+   "covering_sha256": "f6182e6375724a3eb11f086cf60fa501211386e153aa21899b4c25e248e71346",
+   "submitted_file_name": "75,17,03,03=137.txt",
+   "submitted_file_sha256": "97d03885a6ddbb598270335a2a9aed7a9443b22fe9e39d1621da4ef7d75c34fe",
+   "seed_file": "seeds/v1.2/75_17_minus_22_42.txt",
+   "seed_sha256": "8405a5cb8d7a05d5ab3f8087dcb5796ca2969759dc955e9ec5459835bf5eb11a",
+   "seed_blocks": 155,
+   "seed_space": "PG(3,5)",
+   "seed_construction": "the weighting of C(77,17,3) <= 139 of this version with one copy less at the points 22 and 42 (counted from 0 in the order of the points); every plane with three or more labels is a block",
+   "seed_weights": "102000001000120002001000200121010000000000000100000100001201002011100010010101010012012101020010000101010020100101010201101010011001101022000200200000002010",
+   "seed_text_of_the_generator": "new-targets-3-5-77-17-g1-17-91",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio u1 --race 1 --seed 40000001 --checkpoint 10 --report 60 --seconds 300",
+   "time_to_covering": "about 6 seconds, by the times of the files",
+   "found_utc": "2026-12-27T00:32:22Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    77,
+    17,
+    3
+   ],
+   "blocks": 139,
+   "previous_best": 140,
+   "previous_best_source": "V. Korol, version 2.0 of their data",
+   "covering_file": "coverings/C_77_17_3_139.txt",
+   "covering_sha256": "d9dfee22c15abc3bf5637b995f0e946032e9f83f59cde4c67d121213dd068267",
+   "submitted_file_name": "77,17,03,03=139.txt",
+   "submitted_file_sha256": "c1b5f7975fc39ce9d76ff502180a1160b1fb372d3000cfbdfa3f26c18b72a746",
+   "construction": "planes of a weighted projective space, light planes joined in pairs, see docs/v1.2.0/REPORT.md; no search",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "space": "PG(3,5)",
+   "points_of_weight_2": 17,
+   "weights": "102000001000120002001010200121010000000000100100000100001201002011100010010101010012012101020010000101010020100101010201101010011001101022000200200000002010",
+   "order_of_the_points": "vectors of length 4 whose first coordinate that is not 0 is 1, in lexicographic order; for GF(4) the elements are 0, 1, w, w+1 written as 0, 1, 2, 3",
+   "seed_text_of_the_generator": "new-targets-3-5-77-17-g1-17-91",
+   "found_utc": "2026-12-26",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    84,
+    19,
+    3
+   ],
+   "blocks": 140,
+   "previous_best": 142,
+   "previous_best_source": "F. Atzeni, 2025, La Jolla data 1.2.1",
+   "covering_file": "coverings/C_84_19_3_140.txt",
+   "covering_sha256": "7442947e094b55c75b536c534849af342d030f5ee0139cef3500e923269e5d50",
+   "submitted_file_name": "84,19,03,03=140.txt",
+   "submitted_file_sha256": "f547f7e514ba6d63fd46eeb9a734e5e6e29ceafbd99d0ad1bb9a096082bf16bc",
+   "seed_file": "seeds/v1.2/84_19_m6_01.txt",
+   "seed_sha256": "3020e6c40576534b3f95f328c0f6e9b0ab55d3482180b5c1389365772b185ae5",
+   "seed_blocks": 156,
+   "seed_space": "PG(3,5)",
+   "seed_points_of_weight_2": 6,
+   "seed_text_of_the_generator": "n5-round1-5-84-19-g1-6-0",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio u1 --race 1 --seed 3010 --checkpoint 10 --report 60",
+   "found_utc": "2026-12-26T21:10:57Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-26, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    86,
+    22,
+    3
+   ],
+   "blocks": 84,
+   "previous_best": 85,
+   "previous_best_source": "La Jolla data 1.2.1",
+   "covering_file": "coverings/C_86_22_3_84.txt",
+   "covering_sha256": "55f377184168d4fad723dd209d925a083f3ea859f2181abf7e6d9c7f60413659",
+   "submitted_file_name": "86,22,03,03=84.txt",
+   "submitted_file_sha256": "3d052cb22c8db6e791752b55e405d91933b3ef8043580abf79e9db1aa2271c43",
+   "construction": "by hand, 2026-12-24, see docs/v1.2.0/REPORT.md; no search and no starting covering",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-24, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    95,
+    21,
+    3
+   ],
+   "blocks": 143,
+   "previous_best": 145,
+   "previous_best_source": "V. Korol, version 2.0 of their data; 146 on the Covering Repository",
+   "covering_file": "coverings/C_95_21_3_143.txt",
+   "covering_sha256": "af4f719b3c2ab5d6855476dfaa445e257c915709f1b03a43d761d8e37063b181",
+   "submitted_file_name": "95,21,03,03=143.txt",
+   "submitted_file_sha256": "c5735400dfb20932815fb954812f736b96f31a81f11c16860c32b7f529541266",
+   "construction": "from coverings/C_96_21_3_143.txt: the point 96 deleted, another point in its place in the 31 blocks that had it; no search",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "found_utc": "2026-12-27",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  },
+  {
+   "parameters": [
+    96,
+    21,
+    3
+   ],
+   "blocks": 143,
+   "previous_best": 145,
+   "previous_best_source": "V. Korol, version 2.0 of their data; 148 on the Covering Repository",
+   "covering_file": "coverings/C_96_21_3_143.txt",
+   "covering_sha256": "1b7adea745b4a3b1e0ac79551c8f6ec26ad1515206bdbdc12db855f58d705a37",
+   "submitted_file_name": "96,21,03,03=143.txt",
+   "submitted_file_sha256": "c6b1c9ca793f8c8a139ea256d6bf2183a4127c8842db716064cc3cd5290b8624",
+   "seed_file": "seeds/v1.2/96_21_m26_145_G_1230.txt",
+   "seed_sha256": "88b5e2c6f3230bb244599c2211fedce67d20bb1c475e1ef2b86c8c425e553e0f",
+   "seed_blocks": 156,
+   "seed_space": "PG(3,5)",
+   "seed_points_of_weight_2": 26,
+   "seed_text_of_the_generator": "local-old-5-96-21-g1-26-1230",
+   "seed_blocks_from_planes_alone": 145,
+   "seed_weights": "000012000101001010101001010000000000000112002100020200020100101010120210210000221110012120120100022000011020101022010110000010212100010002021020110122000111",
+   "order_of_the_points": "vectors of length 4 whose first coordinate that is not 0 is 1, in lexicographic order; for GF(4) the elements are 0, 1, w, w+1 written as 0, 1, 2, 3",
+   "seed_software": "Python 3.13.17, numpy 2.4.2, numba 0.64.0",
+   "idea_of_more_points_of_weight_2": "V. Korol, 10.5281/zenodo.25654452",
+   "search_program": "CovSearch 0.1.0, not published",
+   "search_program_sha256": "7516d58c43a3decfaac4949fd9ce3dbfd3cd9db35b01b1d521e54065d887d62e",
+   "search_arguments": "--threads 12 --portfolio u1 --race 1 --seed 430000001 --checkpoint 10 --report 60 --seconds 300",
+   "time_to_covering": "about 5 seconds, by the times of the files",
+   "found_utc": "2026-12-27T04:52:22Z",
+   "repeatable": "not tested: 12 threads that end each other",
+   "verification": {
+    "verify.py": "VALID",
+    "check_pairs.py": "COVERING"
+   },
+   "covering_repository": "submitted by the author, date of the entry 2026-12-27, listed as a record under the author's name with this number of blocks, read by the author on 2026-12-27",
+   "version_added": "1.2.0"
+  }
+ ]
+}
