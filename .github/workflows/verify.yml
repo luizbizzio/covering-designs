@@ -1,0 +1,48 @@
+# Checks every covering with both verifiers, and every file with SHA256SUMS.
+# Python only, no packages, no secrets, read access only.
+name: Verify coverings
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check every covering with both verifiers
+        shell: bash
+        run: |
+          n=0
+          for f in coverings/*; do
+            name=$(basename "$f")
+            if [[ ! "$name" =~ ^C_([0-9]+)_([0-9]+)_3_([0-9]+)\.txt$ ]]; then
+              echo "FAILED: unexpected name $f"; exit 1
+            fi
+            v=${BASH_REMATCH[1]}; k=${BASH_REMATCH[2]}; b=${BASH_REMATCH[3]}
+            first=$(python3 verification/verify.py "$v" "$k" 3 "$f" --blocks "$b" | tail -n 1) || { echo "FAILED: verify.py, $f: $first"; exit 1; }
+            second=$(python3 verification/check_pairs.py "$v" "$k" "$f" | tail -n 1) || { echo "FAILED: check_pairs.py, $f: $second"; exit 1; }
+            if [[ "$first" != "VALID: ($v,$k,3) covering with $b blocks" ]]; then
+              echo "FAILED: verify.py, $f: $first"; exit 1
+            fi
+            if [[ "$second" != "COVERING: ($v,$k,3) with $b blocks" ]]; then
+              echo "FAILED: check_pairs.py, $f: $second"; exit 1
+            fi
+            echo "right: $name"
+            n=$((n + 1))
+          done
+          echo "$n coverings accepted by both verifiers"
+
+      - name: Check the hashes
+        shell: bash
+        run: sha256sum -c SHA256SUMS

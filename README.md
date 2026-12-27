@@ -34,8 +34,7 @@ State of 2026-12-27. It can change on any day.
 | C(96,21,3) | 128 | [**143**](coverings/C_96_21_3_143.txt) | 145, V. Korol | 1.2.0 |
 
 - **These are upper bounds. None is proven optimal.** C(86,22,3) is 83 or 84, and which one is open.
-- **Listed on the [Covering Repository](https://coveringrepository.com):** all 17, as records under the author's name, read by the author on
-  2026-12-27.
+- **Listed on the [Covering Repository](https://coveringrepository.com):** all 17, as records under the author's name, on 2026-12-27.
 - **C(95,21,3) ≤ 143 follows from C(96,21,3) ≤ 143** by deleting one point. With two points the same rule gives C(94,21,3) ≤ 143, which
   is only a tie with V. Korol.
 - **Lower bounds,** all 17 rows: La Jolla data, version 1.2.1, [10.5281/zenodo.24119701](https://doi.org/10.5281/zenodo.24119701). Those of
@@ -58,13 +57,13 @@ points 1 to v.
 
 - **Versions 1.0.0 and 1.1.0:** the programs are in the [tag v1.1.0, folder `reproduce/`](https://github.com/luizbizzio/covering-designs/tree/v1.1.0/reproduce).
 - **Version 1.2.0 can be checked, but its searches cannot be repeated from this package.** They were made with a later program,
-  which stays private by decision of the author. (86,22), (45,13), (50,14) and (77,17) need no search: they can be built again from
-  the [report](docs/v1.2.0/REPORT.md), and (95,21) from the file for (96,21).
+  which is private. (86,22), (45,13), (50,14) and (77,17) need no search: they can be built again from the
+  [report](docs/v1.2.0/REPORT.md), and (95,21) from the file for (96,21).
 
 ## Method and credits
 
-- **Method:** planes of PG(3,4) and PG(3,5) with point weights 0, 1 and 2, then weighted local search. C(86,22,3) ≤ 84 was built by
-  hand, with a short proof. No new algorithm is claimed. Details: [`docs/v1.2.0/REPORT.md`](docs/v1.2.0/REPORT.md).
+- **Method:** planes of PG(3,4) and PG(3,5) with point weights 0, 1 and 2, then weighted local search. C(86,22,3) ≤ 84 was built
+  without a search, with a short proof. No new algorithm is claimed. Details: [`docs/v1.2.0/REPORT.md`](docs/v1.2.0/REPORT.md).
 - **V. Korol:** the idea of using many points of weight 2, from version 2.0 of their data,
   [10.5281/zenodo.25654452](https://doi.org/10.5281/zenodo.25654452).
 - **W. van Staden:** the local search follows ideas of
@@ -89,10 +88,16 @@ Their folders `reproduce/`, `submission/` and `audit/` are only in the [tag v1.1
 | `verification/` | the two checkers and their output |
 | `docs/` | history, and for each version: report, novelty audit, provenance |
 
-## AI assistance
+## Author and tools
 
-The author directed this work and is responsible for it. AI systems are not authors. Claude (Anthropic), Astra and GPT-6.2 Sol
-(OpenAI) took part: each contribution is in [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md). **There was no human review.**
+**Luiz Bizzio** started and directs this project: chose its goals, set or approved the searches of every version, submitted every
+record, and is responsible for what is published. All searches ran on the author's personal computer.
+
+**AI tools used:** Claude Opus 5.6, Claude Opus 5.5, Astra 6.3 and GPT-6.2 Sol. Under the author's direction, Claude wrote most of
+the programs, proofs and texts. The others helped with the first investigation, reviews and checks. Details:
+[`AI_DISCLOSURE.md`](AI_DISCLOSURE.md).
+
+**Every covering can be checked by anyone** with the two programs in this repository. The work has not been peer reviewed.
 
 ## Licence and contributing
 
