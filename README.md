@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25555549.svg)](https://doi.org/10.5281/zenodo.25555549)
 
 **Luiz Bizzio**, Independent Researcher, ORCID [0009-0007-3653-0926](https://orcid.org/0009-0007-3653-0926)
-Version 1.2.0, 2026-12-27
+Version 1.2.0, 2026-12-27, DOI [10.5281/zenodo.25676851](https://doi.org/10.5281/zenodo.25676851)
 
 Explicit covering designs with 3-element subsets, each with a file that anyone can check. A (v,k,t) covering design is a
 family of k-element subsets (blocks) of a v-set such that every t-element subset lies in at least one block. C(v,k,t) is the
