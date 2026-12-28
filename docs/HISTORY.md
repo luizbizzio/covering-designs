@@ -8,7 +8,7 @@ All versions, all superseded bounds, and who has the better value. State of 2026
 
 | Version | Date | DOI | New | Documents |
 |---|---|---|---|---|
-| 1.3.0 | 2026-12-28 | concept DOI [10.5281/zenodo.25555549](https://doi.org/10.5281/zenodo.25555549) | 7 parameter sets, one covering each; (50,14) and (84,19) replace 75 and 140 | [report](v1.3.0/REPORT.md), [novelty audit](v1.3.0/NOVELTY_AUDIT.md), [provenance](v1.3.0/PROVENANCE.json), [release notes](v1.3.0/RELEASE_NOTES.md) |
+| 1.3.0 | 2026-12-28 | [10.5281/zenodo.25708417](https://doi.org/10.5281/zenodo.25708417) | 7 parameter sets, one covering each; (50,14) and (84,19) replace 75 and 140 | [report](v1.3.0/REPORT.md), [novelty audit](v1.3.0/NOVELTY_AUDIT.md), [provenance](v1.3.0/PROVENANCE.json), [release notes](v1.3.0/RELEASE_NOTES.md) |
 | 1.2.0 | 2026-12-27 | [10.5281/zenodo.25676851](https://doi.org/10.5281/zenodo.25676851) | 15 parameter sets, one covering each | [report](v1.2.0/REPORT.md), [novelty audit](v1.2.0/NOVELTY_AUDIT.md), [provenance](v1.2.0/PROVENANCE.json), [release notes](v1.2.0/RELEASE_NOTES.md) |
 | 1.1.0 | 2026-12-23 | [10.5281/zenodo.25577454](https://doi.org/10.5281/zenodo.25577454) | 5 coverings | [report](v1.1.0/REPORT.md), [novelty audit of 1.0.0 and 1.1.0](v1.1.0/NOVELTY_AUDIT.md), [provenance of 1.0.0 and 1.1.0](v1.1.0/PROVENANCE.json), [release notes](v1.1.0/RELEASE_NOTES.md) |
 | 1.0.0 | 2026-12-23 | [10.5281/zenodo.25555550](https://doi.org/10.5281/zenodo.25555550) | 4 coverings | [report](v1.0.0/REPORT.md), [licence review](https://github.com/luizbizzio/covering-designs/blob/v1.1.0/LICENSE_REVIEW.md) in the tag |
