@@ -78,18 +78,32 @@ Repository showed the same three values on 2026-12-28. La Jolla data 1.2.1 and t
 smaller value.
 ² The same value, 139, also follows from C(77,17,3) ≤ 139 of version 1.2.0 by deleting one point: a tie, not counted above.
 
-**Exact values:** C(36,12,3) = C(39,13,3) = 40 and C(80,20,3) = C(84,21,3) = 85, from the related note
-([10.5281/zenodo.25701919](https://doi.org/10.5281/zenodo.25701919)); see the next section.
+**Exact values:** C(36,12,3) = C(39,13,3) = 40 and C(80,20,3) = C(84,21,3) = 85, from the related note, version 2.2
+([10.5281/zenodo.25772396](https://doi.org/10.5281/zenodo.25772396)); see the next section.
 
 **All superseded coverings** of this repository, with the better values and their dates: [`docs/HISTORY.md`](docs/HISTORY.md).
 
 ## Related note: exact values
 
-The author's note *Two families of triple covering numbers from PG(3,q)*, version 2.0, Zenodo, 28 December 2026,
-[10.5281/zenodo.25701919](https://doi.org/10.5281/zenodo.25701919), proves C(q³+q², q²+q, 3) ≥ q³+q²+q+1 and
-C(q³+q²+q, q²+q+1, 3) ≥ q³+q²+q+1 for every integer q ≥ 3, with equality for prime powers q. In particular
-C(36,12,3) = C(39,13,3) = 40 and C(80,20,3) = C(84,21,3) = 85. The proofs were found by an AI system and have not been reviewed
-by a person; see the note. All versions of the note: [10.5281/zenodo.25700343](https://doi.org/10.5281/zenodo.25700343).
+The author's note *Two families of triple covering numbers from PG(3,q)*, version 2.2, Zenodo, 30 December 2026,
+[10.5281/zenodo.25772396](https://doi.org/10.5281/zenodo.25772396), proves C(q³+q², q²+q, 3) ≥ q³+q²+q+1 (Theorem 1.1) and
+C(q³+q²+q, q²+q+1, 3) ≥ q³+q²+q+1 (Theorem 1.2) for every integer q ≥ 3, with equality for prime powers q. In particular
+C(36,12,3) = C(39,13,3) = 40 and C(80,20,3) = C(84,21,3) = 85. In the words of the note: "For every integer q ≥ 4, the lower bound
+of Theorem 1.2, with equality for prime powers, is stated in the draft [13] of James Sealtiel, public on GitHub since 21 December 2026
+(commit e90bbe2) and so earlier than version 1.0 of this note." Reference [13] of the note is James Sealtiel, *A proposed formula for
+triple covering numbers and projective-plane links in Schönheim-tight coverings*, research draft,
+[github.com/jamessmath/triple-covering-numbers](https://github.com/jamessmath/triple-covering-numbers).
+
+Both theorems, with the equality for prime powers, have a formal proof in Lean 4. The written proofs were found by an AI system,
+and the Lean proof was written by another AI system. **No person has reviewed the proofs yet**, neither the written ones nor the
+Lean proof; see the note. All versions of the note: [10.5281/zenodo.25700343](https://doi.org/10.5281/zenodo.25700343). The files of version 2.2, with the Lean project and the check
+programs: [covering-papers, folder `triple-coverings-pg3q`](https://github.com/luizbizzio/covering-papers/tree/main/triple-coverings-pg3q).
+
+## Related repositories
+
+- [opencovering](https://github.com/luizbizzio/opencovering): OpenCovering, the search program, published since version 1.0.0; DOI for all versions [10.5281/zenodo.25773349](https://doi.org/10.5281/zenodo.25773349).
+- [covering-papers](https://github.com/luizbizzio/covering-papers): the author's papers on covering designs, with their formal
+  proofs and check programs.
 
 ## Verify
 
@@ -106,19 +120,20 @@ points 1 to v.
 
 - **Versions 1.0.0 and 1.1.0:** the programs are in the [tag v1.1.0, folder `reproduce/`](https://github.com/luizbizzio/covering-designs/tree/v1.1.0/reproduce).
 - **Versions 1.2.0 and 1.3.0 can be checked, but their searches cannot be repeated from this package.** They were made with a later
-  program, which is private. (86,22), (45,13), (50,14) and (77,17) need no search: they can be built again from the reports, and
+  program, called CovSearch in the provenance files: version 0.1.0, and an earlier build for (65,17). **Version 0.1.0 was not
+  published itself.** The program is now published as OpenCovering, [opencovering](https://github.com/luizbizzio/opencovering), DOI for all versions [10.5281/zenodo.25773349](https://doi.org/10.5281/zenodo.25773349). (86,22), (45,13), (50,14) and (77,17) need no search: they can be built again from the reports, and
   (95,21) from the file for (96,21).
 - **For version 1.3.0:** [`docs/v1.3.0/PROVENANCE.json`](docs/v1.3.0/PROVENANCE.json) gives, for each of the eight searches, the starting
   covering, the arguments of the search and the time it was found, and for each covering its state on the Covering Repository.
   It gives the SHA-256 hashes of the search program and of the files submitted to the Covering Repository. The starting coverings
-  are in `seeds/v1.3/`. **Not included:** the search program, the submitted files, the search lists and the logs of the runs.
+  are in `seeds/v1.3/`. **Not included:** CovSearch 0.1.0, the submitted files, the search lists and the logs of the runs.
   The search lists and the logs have no hash here.
 
 ## Method and credits
 
 - **Method:** planes of PG(3,4) and PG(3,5) with point weights 0, 1 and 2, then weighted local search. C(86,22,3) ≤ 84 was built
   without a search, with a short proof. C(50,14,3) ≤ 74 comes from planes alone, without a search. The other coverings of version
-  1.3.0 were found by the private search program, in search lists started by the author. No new algorithm is claimed. Details:
+  1.3.0 were found by CovSearch 0.1.0, which was not published itself (see above), in search lists started by the author. No new algorithm is claimed. Details:
   [`docs/v1.3.0/REPORT.md`](docs/v1.3.0/REPORT.md) and [`docs/v1.2.0/REPORT.md`](docs/v1.2.0/REPORT.md).
 - **V. Korol:** the idea of using many points of weight 2, from version 2.0 of their data,
   [10.5281/zenodo.25654452](https://doi.org/10.5281/zenodo.25654452).

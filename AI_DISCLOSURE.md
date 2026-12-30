@@ -23,7 +23,7 @@ AI systems are not authors.
 | AI system | What it did | Versions |
 |---|---|---|
 | **Claude Opus 5.6** (Anthropic) | Wrote the first verifier, the search program and the generator of the starting coverings | 1.0.0, used again in 1.1.0 |
-| | Wrote the later search program, which is not published, together with Claude Opus 5.5. Proposed parameter sets by counting, and prepared the searches. Built the coverings for (45,13), (50,14) and (77,17) from planes. Ran the test that found C(65,17,3) ≤ 82. Compared the results with public sources and wrote most of the documents. In a separate session it reviewed the work, counted the coverings again and wrote the file for (95,21) | 1.2.0 |
+| | Wrote the later search program, CovSearch, together with Claude Opus 5.5. Its version 0.1.0 was not published itself; the program is now published as OpenCovering. Proposed parameter sets by counting, and prepared the searches. Built the coverings for (45,13), (50,14) and (77,17) from planes. Ran the test that found C(65,17,3) ≤ 82. Compared the results with public sources and wrote most of the documents. In a separate session it reviewed the work, counted the coverings again and wrote the file for (95,21) | 1.2.0 |
 | **Claude Opus 5.5** (Anthropic) | Screened parameter sets, prepared and ran the searches, checked the coverings and compared them with public sources. Wrote the second verifier, the programs that repeat the searches, and the documents | 1.0.0, 1.1.0 |
 | | **Built and proved C(86,22,3) ≤ 84.** Wrote the later search program together with Claude Opus 5.6, the generator for weightings with many points of weight 2, and part of the documents. Ran the generator for the starts of (71,16) and (96,21) | 1.2.0 |
 | **Claude Opus 5.6** (Anthropic) | Built C(50,14,3) ≤ 74 from planes alone. Wrote the program that runs the search lists, and prepared list 2c, which found C(90,20,3) ≤ 141 | 1.3.0 |
@@ -43,6 +43,6 @@ AI systems are not authors.
 
 No new algorithm is claimed. The ideas of V. Korol and W. van Staden are credited in the [report](docs/v1.2.0/REPORT.md).
 
-**Related note.** The author's note *Two families of triple covering numbers from PG(3,q)*, version 2.0, [10.5281/zenodo.25701919](https://doi.org/10.5281/zenodo.25701919), is a separate work with its own account of AI use: its proofs were found by Astra 6.3 and have not been reviewed by a person.
+**Related note.** The author's note *Two families of triple covering numbers from PG(3,q)*, version 2.2, [10.5281/zenodo.25772396](https://doi.org/10.5281/zenodo.25772396), is a separate work with its own account of AI use: its proofs were found by Astra 6.3, and its formal proof in Lean 4 was written by Claude Opus 5.6. No person has reviewed the proofs yet, neither the written ones nor the Lean proof.
 
 The full earlier account is in the [tag v1.2.0](https://github.com/luizbizzio/covering-designs/blob/v1.2.0/AI_DISCLOSURE.md).

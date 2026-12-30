@@ -23,7 +23,7 @@ keywords:
   - PG(3,5)
   - local search
 abstract: >-
-  A (v,k,t) covering design is a family of k-element blocks of a v-set such that every t-subset lies in some block; C(v,k,t) is the least number of blocks. Version 1.3.0 adds explicit (v,k,3) coverings with 73, 74, 81, 78, 133, 79, 135, 138 and 141 blocks for (v,k) = (49,14), (50,14), (76,20), (77,21), (82,19), (82,22), (83,19), (84,19) and (90,20). The coverings for (50,14) and (84,19) replace those with 75 and 140 blocks of version 1.2.0. Compared with the best upper bounds of other authors that we found in public sources up to 2026-12-28, they are one, two, one, one, one, one, four, four and four blocks lower. For (82,19) that value is only the name of a file, which we did not check. The covering for (50,14) comes from planes alone, without a search. The others were found by the private search program of version 1.2.0, in search lists started by the author. Values obtained only by deleting points are marked as derived: C(95,21,3) <= 143 of version 1.2.0 follows from C(96,21,3) <= 143, and C(89,20,3) <= 141 follows from C(90,20,3) <= 141. These are upper bounds only, and none is claimed to be optimal. No new algorithm is claimed. Every covering is checked by two independent exact verifiers, which are included. The search program is not included, so the searches cannot be repeated from the package. The author directed the work and is responsible for it. AI tools took part, see AI_DISCLOSURE.md. There was no human review. Related: the author's note, version 2.0, on the exact values C(q^3+q^2,q^2+q,3) = C(q^3+q^2+q,q^2+q+1,3) = q^3+q^2+q+1 for prime powers q >= 3, doi:10.5281/zenodo.25701919.
+  A (v,k,t) covering design is a family of k-element blocks of a v-set such that every t-subset lies in some block; C(v,k,t) is the least number of blocks. Version 1.3.0 adds explicit (v,k,3) coverings with 73, 74, 81, 78, 133, 79, 135, 138 and 141 blocks for (v,k) = (49,14), (50,14), (76,20), (77,21), (82,19), (82,22), (83,19), (84,19) and (90,20). The coverings for (50,14) and (84,19) replace those with 75 and 140 blocks of version 1.2.0. Compared with the best upper bounds of other authors that we found in public sources up to 2026-12-28, they are one, two, one, one, one, one, four, four and four blocks lower. For (82,19) that value is only the name of a file, which we did not check. The covering for (50,14) comes from planes alone, without a search. The others were found by the private search program of version 1.2.0, in search lists started by the author. Values obtained only by deleting points are marked as derived: C(95,21,3) <= 143 of version 1.2.0 follows from C(96,21,3) <= 143, and C(89,20,3) <= 141 follows from C(90,20,3) <= 141. These are upper bounds only, and none is claimed to be optimal. No new algorithm is claimed. Every covering is checked by two independent exact verifiers, which are included. The search program is not included, so the searches cannot be repeated from the package. The author directed the work and is responsible for it. AI tools took part, see AI_DISCLOSURE.md. There was no human review. Related: the author's note, version 2.2, on the exact values C(q^3+q^2,q^2+q,3) = C(q^3+q^2+q,q^2+q+1,3) = q^3+q^2+q+1 for prime powers q >= 3, doi:10.5281/zenodo.25772396 (all versions: doi:10.5281/zenodo.25700343).
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25708417
@@ -68,9 +68,9 @@ references:
       - family-names: "Bizzio"
         given-names: "Luiz"
         orcid: "https://orcid.org/0009-0007-3653-0926"
-    version: "2.0"
-    date-published: "2026-12-28"
-    doi: 10.5281/zenodo.25701919
+    version: "2.2"
+    date-published: "2026-12-30"
+    doi: 10.5281/zenodo.25772396
   - type: data
     title: "La Jolla Coverings Repository"
     authors:
