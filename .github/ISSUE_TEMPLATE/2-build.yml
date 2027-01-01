@@ -1,0 +1,19 @@
+name: A verifier does not work
+description: A program of this repository fails.
+labels:
+  - bug
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command and system
+      placeholder: python verification/verify.py 13 4 2 FILE, on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      render: text
+    validations:
+      required: true

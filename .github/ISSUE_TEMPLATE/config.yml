@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or help
+    url: https://github.com/luizbizzio/covering-designs/discussions/new?category=q-a
+    about: Ask in Discussions. The answer stays there for others.
+  - name: I have a new or smaller covering
+    url: https://github.com/luizbizzio/covering-designs/blob/main/CONTRIBUTING.md
+    about: New coverings are pull requests. This page explains how.
